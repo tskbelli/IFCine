@@ -1,0 +1,5 @@
+<% const publico = typeof perfilVisivel !== 'undefined' ? perfilVisivel : pessoa.privacidade === 'publico' && pessoa.apelido; const caminho = pessoa.apelido ? '/u/' + pessoa.apelido : '/perfil/usuario/' + (pessoa._id || pessoa.id); %>
+<% if (publico) { %><a class="social-identidade" href="<%= caminho %>"><% } else { %><div class="social-identidade"><% } %>
+<span class="social-avatar"><% if (publico && pessoa.fotoPerfilTipo) { %><img loading="lazy" src="/perfil/imagem/<%= pessoa._id %>/avatar" alt=""><% } else { %><i class="bi bi-person" aria-hidden="true"></i><% } %></span>
+<span class="min-w-0"><strong><%= pessoa.nome %></strong><small class="d-block text-secondary"><%= publico && pessoa.apelido ? '@' + pessoa.apelido : t(pessoa.privacidade === 'publico' ? 'Perfil público' : 'Perfil privado') %></small></span>
+<% if (publico) { %></a><% } else { %></div><% } %>

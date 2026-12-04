@@ -1,0 +1,5 @@
+<div class="mb-4">
+    <label for="codigo" class="form-label"><%= t('Código de seis dígitos') %></label>
+    <input id="codigo" type="text" name="codigo" inputmode="numeric" pattern="[0-9]{6}" minlength="6" maxlength="6" autocomplete="one-time-code" class="form-control codigo-auth" required aria-describedby="validade-codigo">
+    <p id="validade-codigo" class="text-secondary mt-2 mb-0"><%= t('O código é válido por 10 minutos e permite até cinco tentativas.') %></p>
+</div>

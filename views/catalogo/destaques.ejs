@@ -1,0 +1,71 @@
+<%- include('cabecalho.ejs', { tituloPagina: 'Destaques' }) %>
+
+<section class="catalogo-topo destaques-hero">
+    <div class="container destaques-hero-conteudo">
+        <span class="eyebrow">IFCine</span>
+        <h1 class="display-5 fw-bold mt-2"><%= t("Destaques") %></h1>
+        <p class="text-secondary mb-4"><%= t("Os favoritos do público e os curtas premiados na gincana.") %></p>
+        <nav class="destaques-nav" aria-label="<%= t('Destaques') %>">
+            <a class="btn btn-ifcine" href="#mais-avaliados"><i class="bi bi-star" aria-hidden="true"></i> <%= t("Mais bem avaliados") %></a>
+            <a class="btn btn-outline-light" href="#gincana"><i class="bi bi-trophy" aria-hidden="true"></i> <%= t("Ganhadores da Gincana") %></a>
+        </nav>
+    </div>
+</section>
+
+<div class="container destaques-conteudo">
+    <section id="mais-avaliados" class="destaques-secao" aria-labelledby="titulo-ranking">
+        <div class="destaques-intro mb-4">
+            <span class="eyebrow"><%= t("Escolha do público") %></span>
+            <h2 id="titulo-ranking" class="h3"><%= t("Filmes mais bem avaliados") %></h2>
+            <details class="destaques-regra"><summary><%= t("Como funciona o ranking") %></summary><p class="text-secondary mb-0 mt-2"><%= t("Ranking pela média das estrelas. Em caso de empate, vence quem tem mais avaliações; persistindo, vale a ordem alfabética.") %></p></details>
+        </div>
+        <% if (ranking.length) { %>
+            <%- include('../partials/podio.ejs', { colocados: ranking, mostrarAvaliacoes: true }) %>
+            <% if (ranking.length < 3) { %>
+                <p class="text-secondary text-center mt-3"><%= t("O pódio será completado quando mais filmes receberem avaliações.") %></p>
+            <% } %>
+        <% } else { %>
+            <div class="estado-vazio compacto">
+                <i class="bi bi-star" aria-hidden="true"></i>
+                <h3 class="h5"><%= t("O ranking começa com a primeira avaliação") %></h3>
+                <p><%= t("Explore o catálogo e deixe suas estrelas.") %></p>
+                <a href="/" class="btn btn-ifcine"><%= t("Ver catálogo") %></a>
+            </div>
+        <% } %>
+    </section>
+
+    <section id="gincana" class="destaques-secao destaques-premios" aria-labelledby="titulo-gincana">
+        <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-4">
+            <div>
+                <span class="eyebrow"><%= t("Curtas premiados") %></span>
+                <h2 id="titulo-gincana" class="h3 mb-0"><%= t("Ganhadores da Gincana") %></h2>
+            </div>
+            <% if (anos.length) { %>
+                <form action="/destaques#gincana" method="get" class="filtro-gincana">
+                    <label for="ano-gincana" class="form-label"><%= t("Edição/ano") %></label>
+                    <div class="d-flex gap-2">
+                        <select id="ano-gincana" name="ano" class="form-select" required>
+                            <% if (ano && !anos.includes(ano)) { %><option value="<%= ano %>" selected><%= ano %> <%= t("(sem edição)") %></option><% } %>
+                            <% for (const item of anos) { %>
+                                <option value="<%= item %>" <%= ano === item ? 'selected' : '' %>><%= t("Gincana") %> <%= item %></option>
+                            <% } %>
+                        </select>
+                        <button type="submit" class="btn btn-ifcine"><%= t("Mostrar") %></button>
+                    </div>
+                </form>
+            <% } %>
+        </div>
+        <% if (edicao) { %>
+            <h3 class="h5 destaques-edicao mb-4"><%= t("Gincana") %> <%= edicao.ano %></h3>
+            <%- include('../partials/podio.ejs', { colocados: ganhadores, mostrarAvaliacoes: false }) %>
+        <% } else { %>
+            <div class="estado-vazio compacto">
+                <i class="bi bi-trophy" aria-hidden="true"></i>
+                <h3 class="h5"><%= anos.length ? t('Nenhuma edição encontrada para esse ano') : t('As próximas premiações aparecem aqui') %></h3>
+                <p class="mb-0"><%= anos.length ? t('Selecione outra edição para ver os ganhadores.') : t('Os vencedores serão exibidos após o cadastro pela administração.') %></p>
+            </div>
+        <% } %>
+    </section>
+</div>
+
+<%- include('rodape.ejs') %>

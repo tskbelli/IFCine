@@ -1,0 +1,8 @@
+<form method="post" action="/perfil/amizade/<%= pessoaId %>" class="d-flex flex-wrap gap-2 amizade-acoes">
+    <input type="hidden" name="csrfPerfil" value="<%= csrfPerfil %>">
+    <input type="hidden" name="origem" value="<%= origem %>">
+    <% if (estado === 'nenhuma') { %><button class="btn btn-ifcine btn-sm" name="acao" value="solicitar"><i class="bi bi-person-plus" aria-hidden="true"></i> <%= t('Adicionar amigo') %></button>
+    <% } else if (estado === 'enviada') { %><span class="small text-secondary align-self-center"><%= t('Solicitação enviada') %></span><button class="btn btn-outline-light btn-sm" name="acao" value="cancelar"><%= t('Cancelar solicitação') %></button>
+    <% } else if (estado === 'recebida') { %><button class="btn btn-ifcine btn-sm" name="acao" value="aceitar"><%= t('Aceitar') %></button><button class="btn btn-outline-light btn-sm" name="acao" value="recusar"><%= t('Recusar') %></button>
+    <% } else if (estado === 'amigos') { %><span class="small align-self-center"><i class="bi bi-person-check" aria-hidden="true"></i> <%= t('Amigos') %></span><button class="btn btn-outline-light btn-sm" name="acao" value="desfazer"><%= t('Desfazer amizade') %></button><% } %>
+</form>

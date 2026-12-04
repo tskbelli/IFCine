@@ -1,0 +1,20 @@
+<%- include('../catalogo/cabecalho.ejs', { tituloPagina: 'Redefinir senha' }) %>
+<section class="auth-section">
+    <div class="container py-5">
+        <div class="auth-card mx-auto">
+            <div class="auth-icon"><i class="bi bi-lock" aria-hidden="true"></i></div>
+            <h1 class="h2 mt-2"><%= t('Redefinir senha') %></h1>
+            <p class="text-secondary"><%= t('Escolha sua nova senha e confirme-a abaixo.') %></p>
+            <form action="/redefinir-senha" method="post" class="auth-form">
+                <%- include('../partials/csrf-auth.ejs') %>
+                <div class="mb-3"><label for="senha" class="form-label"><%= t('Nova senha') %></label>
+                    <%- include('../partials/campo-senha.ejs', { id: 'senha', autocomplete: 'new-password' }) %></div>
+                <div class="mb-3"><label for="confirmarSenha" class="form-label"><%= t('Confirmar nova senha') %></label>
+                    <%- include('../partials/campo-senha.ejs', { id: 'confirmarSenha', autocomplete: 'new-password' }) %></div>
+                <button type="submit" class="btn btn-ifcine w-100" data-carregando="<%= t('Aguarde...') %>"><%= t('Salvar nova senha') %></button>
+            </form>
+            <p class="text-center mt-3 mb-0"><a class="link-verde" href="/login"><%= t('Voltar ao login') %></a></p>
+        </div>
+    </div>
+</section>
+<%- include('../catalogo/rodape.ejs') %>

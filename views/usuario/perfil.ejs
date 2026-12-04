@@ -1,0 +1,80 @@
+<%- include('../catalogo/cabecalho.ejs', { tituloPagina: 'Perfil' }) %>
+<% const meu = typeof proprio === 'undefined' || proprio;
+   const destaques = typeof favoritos === 'undefined' ? [] : favoritos;
+   const lista = typeof listaInteresses === 'undefined' ? [] : listaInteresses;
+   const numeros = typeof stats === 'undefined' ? { quantidade: avaliacoes.length, media: 0 } : stats;
+   const idPerfil = perfil.id || perfil._id;
+   const rede = typeof social === 'undefined' ? null : social;
+   const baseSocial = meu ? '/perfil' : perfil.apelido ? '/u/' + perfil.apelido : '/perfil/usuario/' + idPerfil;
+%>
+<section class="container py-4 py-md-5 perfil-pagina">
+    <div class="perfil-vitrine">
+        <div class="perfil-banner">
+            <% if (perfil.fotoCapaTipo) { %><img src="/perfil/imagem/<%= idPerfil %>/capa" alt=""><% } else { %><span aria-hidden="true"><i class="bi bi-camera-reels"></i> IFCine</span><% } %>
+        </div>
+        <div class="perfil-identidade">
+            <div class="perfil-foto">
+                <% if (perfil.fotoPerfilTipo) { %><img src="/perfil/imagem/<%= idPerfil %>/avatar" alt=""><% } else { %><%= perfil.nome.charAt(0).toUpperCase() %><% } %>
+            </div>
+            <div class="perfil-dados">
+                <span class="eyebrow"><%= t(meu ? 'Meu perfil' : 'Perfil') %></span>
+                <h1 class="h2 mb-1"><%= perfil.nome %></h1>
+                <% if (perfil.apelido) { %><p class="text-secondary mb-1">@<%= perfil.apelido %></p><% } %>
+                <% if (perfil.emailVerificado === true) { %><span class="perfil-verificado"><i class="bi bi-patch-check-fill" aria-hidden="true"></i> <%= t('E-mail verificado') %></span><% } %>
+                <% if (meu) { %><p class="text-secondary small mb-1"><%= perfil.email %></p><% } %>
+                <small class="text-secondary"><%= t('Conta criada em') %> <%= new Date(perfil.dataCadastro).toLocaleDateString(idioma) %></small>
+                <% if (perfil.bio) { %><p class="perfil-bio mt-3 mb-2"><%= perfil.bio %></p><% } %>
+                <% if (perfil.generos?.length) { %><div class="d-flex flex-wrap gap-2 mt-3"><% for (const genero of perfil.generos) { %><span class="badge-genero"><%= t(genero) %></span><% } %></div><% } %>
+            </div>
+            <% if (meu) { %>
+            <div class="perfil-acoes">
+                <a class="btn btn-ifcine" href="/perfil/editar"><i class="bi bi-pencil" aria-hidden="true"></i> <%= t('Editar perfil') %></a>
+                <small class="text-secondary"><i class="bi <%= perfil.privacidade === 'publico' ? 'bi-globe' : 'bi-lock' %>" aria-hidden="true"></i> <%= t(perfil.privacidade === 'publico' ? 'Perfil público' : 'Perfil privado') %></small>
+                <% if (perfil.privacidade === 'publico' && perfil.apelido) { %><a class="small perfil-link" href="/u/<%= perfil.apelido %>"><%= t('Endereço público') %>: /u/<%= perfil.apelido %></a><% } %>
+            </div>
+            <% } else if (rede && usuarioLogado?.tipo === 'usuario') { %>
+            <div class="perfil-acoes"><%- include('../partials/amizade-acoes.ejs',{pessoaId:idPerfil,estado:rede.estado,origem:'perfil'}) %></div>
+            <% } %>
+        </div>
+        <div class="perfil-estatisticas">
+            <% if (rede) { %><div><a href="<%= baseSocial %>/amigos" class="social-contagem"><strong><%= rede.amigos %></strong><span><%= t('Amigos') %></span></a></div><% if(meu){ %><div><a href="/perfil/solicitacoes" class="social-contagem"><i class="bi bi-person-plus" aria-hidden="true"></i><span><%= t('Solicitações de amizade') %></span></a></div><% } %><% } %>
+            <div><strong><%= numeros.quantidade %></strong><span><%= t('Avaliações publicadas') %></span></div>
+            <div><strong><%= destaques.length %></strong><span><%= t('Favoritos') %></span></div>
+            <div><strong><%= numeros.media ? formatarNota(numeros.media) : '—' %> <i class="bi bi-star-fill estrelas" aria-hidden="true"></i></strong><span><%= t('Média de notas') %></span></div>
+            <% if (meu) { %><div><strong><%= lista.length %></strong><span><%= t('Quero assistir') %></span></div><% } %>
+        </div>
+    </div>
+    <div class="perfil-secao mt-5">
+        <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-3"><h2 class="h3 mb-0"><i class="bi bi-heart" aria-hidden="true"></i> <%= t('Filmes favoritos') %></h2><% if (meu) { %><a href="/perfil/editar#favoritos" class="btn btn-outline-light btn-sm"><%= t('Editar') %></a><% } %></div>
+        <% if (!destaques.length) { %><p class="text-secondary"><%= t('Nenhum filme favorito selecionado.') %></p><% } %>
+        <div class="perfil-filmes"><% for (const filme of destaques) { %><%- include('filme-card.ejs', { filme, remover: false }) %><% } %></div>
+    </div>
+    <% if (meu) { %>
+    <div class="perfil-secao mt-5">
+        <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-3"><h2 class="h3 mb-0"><i class="bi bi-bookmark" aria-hidden="true"></i> <%= t('Quero assistir') %></h2><a class="btn btn-outline-light btn-sm" href="/"><%= t('Ver catálogo') %></a></div>
+        <% if (!lista.length) { %><p class="text-secondary"><%= t('Salve filmes do catálogo para assistir depois.') %></p><% } %>
+        <div class="perfil-filmes"><% for (const filme of lista) { %><%- include('filme-card.ejs', { filme, remover: true }) %><% } %></div>
+    </div>
+    <% } %>
+    <% if(typeof assistidos !== 'undefined'){ %><div class="perfil-secao mt-5"><h2 class="h3"><%= t('Filmes assistidos') %></h2><% if(!assistidos.length){ %><p class="text-secondary"><%= t('Nenhum filme marcado como assistido.') %></p><% } %><div class="perfil-filmes"><% for(const item of assistidos){ const filme=item.filme; %><div><%- include('filme-card.ejs',{filme,remover:false}) %><small class="text-secondary"><%= new Date(item.createdAt).toLocaleDateString(idioma) %></small></div><% } %></div></div><% } %>
+    <div class="d-flex flex-wrap justify-content-between align-items-center mt-5 mb-3 gap-2">
+        <div><span class="eyebrow"><%= t(meu ? 'Sua atividade' : 'Atividade') %></span><h2 class="h3 mb-0"><%= t('Histórico de avaliações') %></h2></div>
+        <span class="badge-genero"><%= avaliacoes.length %> <%= t(avaliacoes.length === 1 ? 'registro' : 'registros') %></span>
+    </div>
+    <% if (!avaliacoes.length) { %><div class="estado-vazio"><i class="bi bi-star"></i><h3><%= t('Nenhuma avaliação ainda') %></h3><% if (meu) { %><p><%= t('Explore o catálogo e dê sua primeira nota.') %></p><a class="btn btn-ifcine" href="/"><%= t('Ver catálogo') %></a><% } %></div><% } %>
+    <div class="d-grid gap-3">
+        <% for (const avaliacao of avaliacoes) { %>
+            <article class="historico-card" id="review-<%= avaliacao._id || avaliacao.id %>">
+                <div class="historico-capa"><% if (avaliacao.filme.capaSrc) { %><img loading="lazy" src="<%= avaliacao.filme.capaSrc %>" alt=""><% } else { %><i class="bi bi-camera-reels"></i><% } %></div>
+                <div class="flex-grow-1 min-w-0">
+                    <div class="d-flex flex-wrap justify-content-between gap-2"><h3 class="h5 mb-1"><a href="/filmes/<%= avaliacao.filme.id %>"><%= avaliacao.filme.titulo %></a></h3><%- include('../partials/estrelas.ejs', { valor: avaliacao.nota }) %></div>
+                    <p class="text-secondary small mb-2"><%= t('Atualizada em') %> <%= new Date(avaliacao.updatedAt).toLocaleDateString(idioma) %> · <%= avaliacao.ativo ? t('Publicada') : t('Ocultada pela moderação') %></p>
+                    <% if (avaliacao.comentario) { %><p class="mb-0"><%= avaliacao.comentario %></p><% } %>
+                    <% if(avaliacao.ativo && avaliacao.filme.ativo){ %><%- include('../partials/curtida.ejs',{review:avaliacao,origem:meu?'perfil':'filme'}) %><% } %>
+                </div>
+                <% if (meu) { %><a class="btn btn-outline-light btn-sm" href="/filmes/<%= avaliacao.filme.id %>"><%= t('Editar') %></a><% } %>
+            </article>
+        <% } %>
+    </div>
+</section>
+<%- include('../catalogo/rodape.ejs') %>

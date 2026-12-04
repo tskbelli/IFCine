@@ -1,0 +1,8 @@
+<form class="painel-form mt-4" action="/perfil/senha" method="post" id="senha">
+        <input type="hidden" name="csrfPerfil" value="<%= csrfPerfil %>">
+        <h2 class="h4"><%= t('Alterar senha') %></h2>
+        <div class="mb-3"><label class="form-label" for="senhaAtual"><%= t('Senha atual') %></label><%- include('campo-senha.ejs', { id: 'senhaAtual', autocomplete: 'current-password' }) %></div>
+        <div class="mb-3"><label class="form-label" for="novaSenha"><%= t('Nova senha') %></label><%- include('campo-senha.ejs', { id: 'novaSenha', autocomplete: 'new-password' }) %></div>
+        <div class="mb-3"><label class="form-label" for="confirmarSenha"><%= t('Confirmar nova senha') %></label><%- include('campo-senha.ejs', { id: 'confirmarSenha', autocomplete: 'new-password' }) %></div>
+        <button class="btn btn-ifcine" type="submit"><%= t('Alterar senha') %></button>
+    </form>

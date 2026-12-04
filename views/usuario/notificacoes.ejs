@@ -1,0 +1,15 @@
+<%- include('../catalogo/cabecalho.ejs', { tituloPagina: 'Notificações' }) %>
+<section class="container perfil-pagina py-4 py-md-5">
+    <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-4"><div><span class="eyebrow">IFCine</span><h1 class="h2 mb-0"><%= t('Notificações') %></h1></div>
+    <form method="post" action="/notificacoes/ler"><input type="hidden" name="csrfPerfil" value="<%= csrfPerfil %>"><input type="hidden" name="ate" value="<%= ate %>"><button class="btn btn-outline-light btn-sm"><%= t('Marcar todas como lidas') %></button></form></div>
+    <a class="perfil-link" href="/perfil/solicitacoes"><%= t('Solicitações de amizade') %></a>
+    <div class="d-grid gap-3 mt-4"><% for(const n of notificacoes){ %>
+    <article class="notificacao-card <%= n.lida?'':'notificacao-nova' %>">
+        <div class="d-flex align-items-center justify-content-between flex-wrap gap-2"><%- include('../partials/pessoa-social.ejs',{pessoa:n.ator,perfilVisivel: typeof n.perfilVisivel === 'boolean' ? n.perfilVisivel : n.ator.privacidade === 'publico'}) %><small class="text-secondary"><%= new Date(n.data).toLocaleString(idioma) %><% if(!n.lida){ %> · <%= t('Não lida') %><% } %></small></div>
+        <p class="mb-2 mt-3"><i class="bi <%= n.tipo==='curtida'?'bi-heart':'bi-person-plus' %>" aria-hidden="true"></i> <%= t(n.tipo==='pedido'?'Enviou uma solicitação de amizade.':n.tipo==='aceita'?'Aceitou sua solicitação de amizade.':'Curtiu sua review.') %></p>
+        <% if(n.tipo==='pedido'){ %><%- include('../partials/amizade-acoes.ejs',{pessoaId:n.ator._id,estado:'recebida',origem:'notificacoes'}) %><% } %>
+        <% if(n.tipo==='curtida'){ %><a class="perfil-link" href="/filmes/<%= n.filme %>#review-<%= n.avaliacao %>"><%= t('Ver review') %></a><% } %>
+    </article><% } %></div>
+    <% if(!notificacoes.length){ %><div class="estado-vazio mt-3"><i class="bi bi-bell" aria-hidden="true"></i><p><%= t('Nenhuma notificação por enquanto.') %></p></div><% } %>
+</section>
+<%- include('../catalogo/rodape.ejs') %>

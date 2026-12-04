@@ -1,0 +1,35 @@
+<%- include('../catalogo/cabecalho.ejs', { tituloPagina: 'Editar perfil' }) %>
+<section class="container py-5 perfil-pagina perfil-edicao">
+    <a class="text-secondary" href="/perfil"><i class="bi bi-arrow-left" aria-hidden="true"></i> <%= t('Meu perfil') %></a>
+    <h1 class="h2 mt-3 mb-4"><%= t('Editar perfil') %></h1>
+    <form action="/perfil/editar" method="post" enctype="multipart/form-data" class="painel-form">
+        <input type="hidden" name="csrfPerfil" value="<%= csrfPerfil %>">
+        <h2 class="h4 mb-3"><%= t('Personalização') %></h2>
+        <div class="row g-3 mb-4">
+        <% for (const [campo, rotulo, tipo] of [['fotoPerfil','Foto de perfil','avatar'], ['fotoCapa','Foto de capa','capa']]) { %>
+            <div class="col-md-6">
+                <label class="form-label" for="<%= campo %>"><%= t(rotulo) %></label>
+                <div class="perfil-preview <%= tipo === 'avatar' ? 'preview-avatar' : 'preview-capa' %>">
+                    <% if (perfil[`${campo}Tipo`]) { %><img src="/perfil/imagem/<%= perfil.id %>/<%= tipo %>" alt=""><% } else { %><i class="bi <%= tipo === 'avatar' ? 'bi-person-circle' : 'bi-image' %>" aria-hidden="true"></i><% } %>
+                </div>
+                <input type="file" class="form-control" id="<%= campo %>" name="<%= campo %>" accept="image/jpeg,image/png,image/webp" aria-describedby="ajuda-<%= campo %>">
+                <p class="form-text" id="ajuda-<%= campo %>"><%= t('JPG, PNG ou WebP, até 2 MB. Evite fotos com dados pessoais.') %></p>
+                <% if (perfil[`${campo}Tipo`]) { %><label class="form-check"><input class="form-check-input" type="checkbox" name="remover<%= campo %>" value="1"> <span class="form-check-label"><%= t('Remover imagem atual') %></span></label><% } %>
+            </div>
+        <% } %>
+        </div>
+        <div class="row g-3 mb-3">
+            <div class="col-md-6"><label class="form-label" for="nome"><%= t('Nome') %></label><input class="form-control" name="nome" id="nome" value="<%= perfil.nome %>" minlength="2" maxlength="80" required autocomplete="name"></div>
+            <div class="col-md-6"><label class="form-label" for="apelido"><%= t('Nome de usuário') %></label><input class="form-control" name="apelido" id="apelido" value="<%= perfil.apelido || '' %>" minlength="3" maxlength="24" pattern="[a-zA-Z0-9_]{3,24}" autocomplete="username" aria-describedby="ajuda-apelido"><p class="form-text" id="ajuda-apelido"><%= t('De 3 a 24 letras sem acento, números ou _. Obrigatório para perfil público.') %></p></div>
+        </div>
+        <div class="mb-4"><label class="form-label" for="bio"><%= t('Biografia') %></label><textarea class="form-control" name="bio" id="bio" rows="4" maxlength="300" aria-describedby="ajuda-bio"><%= perfil.bio || '' %></textarea><div class="form-text" id="ajuda-bio"><%= t('Até 300 caracteres. Mantenha o respeito.') %></div></div>
+        <fieldset class="mb-4"><legend class="h5"><%= t('Gêneros favoritos') %></legend><div class="perfil-generos"><% for (const genero of generosPermitidos) { %><label class="form-check"><input class="form-check-input" type="checkbox" name="generos" value="<%= genero %>" <%= perfil.generos?.includes(genero) ? 'checked' : '' %>> <span class="form-check-label"><%= t(genero) %></span></label><% } %></div></fieldset>
+        <fieldset class="mb-4" id="favoritos"><legend class="h5"><%= t('Filmes favoritos') %></legend><p class="text-secondary"><%= t('Escolha até quatro filmes para destacar no perfil.') %></p><div class="row g-3">
+            <% for (let i=0; i<4; i++) { %><div class="col-md-6"><label class="form-label" for="favorito-<%= i %>"><%= t('Filme {numero}', { numero: i+1 }) %></label><select class="form-select" name="favoritos" id="favorito-<%= i %>"><option value=""><%= t('Nenhum') %></option><% for (const filme of filmes) { %><option value="<%= filme.id %>" <%= String(perfil.favoritos?.[i] || '') === String(filme.id) ? 'selected' : '' %>><%= filme.titulo %> (<%= filme.ano %>)</option><% } %></select></div><% } %>
+        </div></fieldset>
+        <fieldset class="mb-4"><legend class="h5"><%= t('Privacidade') %></legend><label class="form-check mb-2"><input class="form-check-input" type="radio" name="privacidade" value="privado" <%= perfil.privacidade !== 'publico' ? 'checked' : '' %> required> <span class="form-check-label"><%= t('Perfil privado') %></span></label><label class="form-check"><input class="form-check-input" type="radio" name="privacidade" value="publico" <%= perfil.privacidade === 'publico' ? 'checked' : '' %>> <span class="form-check-label"><%= t('Perfil público') %></span></label><p class="form-text"><%= t('O perfil público mostra nome, fotos, biografia, favoritos e avaliações publicadas. Seu e-mail e sua lista para assistir permanecem privados.') %></p><p class="form-text"><%= t('Perfis públicos aparecem na Comunidade. Perfis privados podem enviar solicitações; somente amigos aceitos podem visualizar seu perfil, fotos, reviews e atividades. As notas continuam compondo a média geral dos filmes sem identificar o autor.') %></p></fieldset>
+        <div class="d-flex flex-wrap gap-2"><button type="submit" class="btn btn-ifcine"><%= t('Salvar alterações') %></button><a class="btn btn-outline-light" href="/perfil"><%= t('Cancelar') %></a></div>
+    </form>
+    <%- include('../partials/alterar-senha.ejs') %>
+</section>
+<%- include('../catalogo/rodape.ejs') %>

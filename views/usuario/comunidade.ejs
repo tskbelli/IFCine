@@ -1,0 +1,31 @@
+<%- include('../catalogo/cabecalho.ejs', { tituloPagina: tituloLista }) %>
+<section class="container py-4 py-md-5 perfil-pagina">
+    <span class="eyebrow">IFCine</span>
+    <h1 class="h2"><%= t(tituloLista) %></h1>
+    <% if (typeof perfil !== 'undefined') { %>
+        <a class="perfil-link" href="<%= proprio ? '/perfil' : perfil.apelido ? '/u/' + perfil.apelido : '/perfil/usuario/' + perfil._id %>"><%= t('Voltar ao perfil') %></a>
+        <% if (!proprio) { %><p class="text-secondary mt-2"><%= t('Esta lista mostra apenas perfis que você tem permissão para visualizar.') %></p><% } %>
+    <% } else { %>
+        <p class="text-secondary"><%= t('Encontre pessoas que compartilham seu interesse por cinema.') %></p>
+        <form class="busca-social d-flex flex-wrap gap-2 mb-4" action="/comunidade" method="get">
+            <label class="visually-hidden" for="busca-social"><%= t('Buscar por nome ou @usuário') %></label>
+            <input class="form-control" type="search" id="busca-social" name="busca" value="<%= busca %>" placeholder="<%= t('Buscar por nome ou @usuário') %>">
+            <button class="btn btn-ifcine" type="submit"><%= t('Buscar') %></button>
+        </form>
+    <% } %>
+    <div class="social-lista mt-4">
+        <% for (const pessoa of pessoas) { %>
+            <article class="social-pessoa">
+                <%- include('../partials/pessoa-social.ejs',{pessoa,perfilVisivel:true}) %>
+                <% if (proprio && tituloLista === 'Amigos') { %><%- include('../partials/amizade-acoes.ejs',{pessoaId:pessoa._id,estado:'amigos',origem:'lista'}) %><% } %>
+            </article>
+        <% } %>
+    </div>
+    <% if (!pessoas.length) { %><div class="estado-vazio compacto"><p><%= t('Nenhum usuário encontrado.') %></p></div><% } %>
+    <nav class="d-flex flex-wrap gap-3 align-items-center mt-4" aria-label="<%= t('Paginação') %>">
+        <% const url = n => caminho + '?pagina=' + n + (busca ? '&busca=' + encodeURIComponent(busca) : ''); %>
+        <% if (pagina > 1) { %><a class="btn btn-outline-light" href="<%= url(pagina - 1) %>"><%= t('Anterior') %></a><% } %>
+        <% if (pagina * limite < total) { %><a class="btn btn-outline-light" href="<%= url(pagina + 1) %>"><%= t('Próxima') %></a><% } %>
+    </nav>
+</section>
+<%- include('../catalogo/rodape.ejs') %>

@@ -1,0 +1,11 @@
+<%- include('../catalogo/cabecalho.ejs', { tituloPagina: 'Solicitações de amizade' }) %>
+<section class="container perfil-pagina py-4 py-md-5">
+    <span class="eyebrow">IFCine</span><h1 class="h2"><%= t('Solicitações de amizade') %></h1>
+    <a class="perfil-link" href="/perfil/amigos"><%= t('Amigos') %></a> · <a class="perfil-link" href="/comunidade"><%= t('Comunidade') %></a>
+    <% for (const grupo of ['recebida','enviada']) { const itens=pedidos.filter(p=>p.estado===grupo); %>
+    <h2 class="h4 mt-4"><%= t(grupo==='recebida'?'Recebidas':'Enviadas') %></h2>
+    <div class="social-lista"><% for(const item of itens){ %><article class="social-pessoa"><%- include('../partials/pessoa-social.ejs',{pessoa:item.pessoa}) %><%- include('../partials/amizade-acoes.ejs',{pessoaId:item.pessoa._id,estado:item.estado,origem:'pedidos'}) %></article><% } %></div>
+    <% if(!itens.length){ %><p class="text-secondary"><%= t('Nenhuma solicitação pendente.') %></p><% } %>
+    <% } %>
+</section>
+<%- include('../catalogo/rodape.ejs') %>

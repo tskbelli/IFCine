@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Diagnóstico do VLibras | IFCine</title>
+</head>
+<body>
+    <main>
+        <h1>Teste independente do VLibras</h1>
+        <p>Esta página não utiliza os estilos, as configurações, o Bootstrap ou os scripts do IFCine. O widget abaixo usa apenas a integração oficial.</p>
+        <p id="resultado-webgl" role="status">Verificando suporte gráfico…</p>
+        <p id="resultado-script" role="status">Carregando o script oficial…</p>
+        <p>Abra o botão azul de Libras e tente traduzir este texto: Olá! Bem-vindo ao catálogo de filmes.</p>
+        <p>Se o avatar também travar aqui, abra o <a href="https://vlibras.gov.br/app/unity/index.html" target="_blank" rel="noopener noreferrer">player oficial em outra aba</a> para verificar se o motor gráfico consegue iniciar. Essa página direta não substitui o widget nem testa a tradução completa.</p>
+        <p>Se o erro continuar, pressione F12 e consulte as abas Console e Rede (Network). Anote os erros em vermelho e os endereços dos arquivos que falharam.</p>
+        <p><a href="/">Voltar ao IFCine</a></p>
+    </main>
+    <script>
+        (function () {
+            const resultado = document.getElementById('resultado-webgl');
+            try {
+                const canvas = document.createElement('canvas');
+                const gl = canvas.getContext('webgl2') || canvas.getContext('webgl');
+                resultado.textContent = gl ? 'WebGL disponível neste navegador (isso não garante o carregamento do avatar).' : 'WebGL indisponível. Verifique a aceleração gráfica do navegador.';
+                gl?.getExtension('WEBGL_lose_context')?.loseContext();
+            } catch {
+                resultado.textContent = 'Não foi possível iniciar o teste de WebGL.';
+            }
+            const estado = document.getElementById('resultado-script');
+            const script = document.createElement('script');
+            script.src = 'https://vlibras.gov.br/app/vlibras-plugin.js';
+            script.charset = 'UTF-8';
+            script.onload = () => { estado.textContent = 'Script oficial recebido. Aguarde o botão azul e teste o avatar.'; };
+            script.onerror = () => { estado.textContent = 'Falha ao receber o script oficial. Confira a aba Rede do navegador.'; };
+            document.body.appendChild(script);
+        })();
+    </script>
+</body>
+</html>

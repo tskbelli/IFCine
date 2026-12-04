@@ -1,0 +1,22 @@
+<%- include('../catalogo/cabecalho.ejs', { tituloPagina: 'Verificar e-mail' }) %>
+<section class="auth-section">
+    <div class="container py-5">
+        <div class="auth-card mx-auto">
+            <div class="auth-icon"><i class="bi bi-envelope-check" aria-hidden="true"></i></div>
+            <h1 class="h2 mt-2"><%= t('Verificar e-mail') %></h1>
+            <p class="text-secondary"><%= t('Digite o código enviado para:') %> <strong class="email-auth"><%= dados.email %></strong></p>
+            <form action="/verificar-email" method="post" class="auth-form">
+                <%- include('../partials/csrf-auth.ejs') %>
+<%- include('../partials/campo-codigo.ejs') %>
+                <button type="submit" class="btn btn-ifcine w-100" data-carregando="<%= t('Aguarde...') %>"><%= t('Verificar e-mail') %></button>
+            </form>
+            <form action="/reenviar-email" method="post" class="text-center mt-3 auth-form">
+                <%- include('../partials/csrf-auth.ejs') %>
+                <button class="btn btn-link link-verde" type="submit" data-carregando="<%= t('Aguarde...') %>"><%= t('Reenviar código') %></button>
+            </form>
+            <p class="text-secondary text-center small"><%= t('Aguarde pelo menos 60 segundos entre envios.') %></p>
+            <p class="text-center mt-3 mb-0"><a class="link-verde" href="/login"><%= t('Voltar ao login') %></a></p>
+        </div>
+    </div>
+</section>
+<%- include('../catalogo/rodape.ejs') %>

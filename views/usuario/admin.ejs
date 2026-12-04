@@ -1,0 +1,12 @@
+<%- include('../catalogo/cabecalho.ejs', { tituloPagina: 'Perfil' }) %>
+<section class="container py-5 perfil-pagina">
+    <div class="perfil-vitrine p-4 p-md-5">
+        <div class="d-flex align-items-center flex-wrap gap-3">
+            <span class="admin-perfil-icone"><i class="bi bi-shield-lock" aria-hidden="true"></i></span>
+            <div><span class="eyebrow">IFCine</span><h1 class="h2"><%= t('Administrador') %></h1><p class="text-secondary mb-0"><%= t('Perfil institucional, sem personalização.') %></p></div>
+        </div>
+        <a class="btn btn-ifcine mt-4" href="/adm"><%= t('Administração') %></a>
+    </div>
+    <%- include('../partials/alterar-senha.ejs') %>
+</section>
+<%- include('../catalogo/rodape.ejs') %>

@@ -1,0 +1,2034 @@
+{
+  "(desativado)": {
+    "en": "(disabled)",
+    "es": "(desactivado)"
+  },
+  "(sem edição)": {
+    "en": "(no edition)",
+    "es": "(sin edición)"
+  },
+  ". Ao salvar, sua avaliação será atualizada.": {
+    "en": ". Saving will update your review.",
+    "es": ". Al guardar, se actualizará tu reseña."
+  },
+  "A capa deve ter no máximo 5 MB.": {
+    "en": "The cover must be no larger than 5 MB.",
+    "es": "La portada debe tener un máximo de 5 MB."
+  },
+  "A duração deve ser maior que zero e não pode ultrapassar 5min00s.": {
+    "en": "Duration must be greater than zero and cannot exceed 5min00s.",
+    "es": "La duración debe ser mayor que cero y no puede superar 5min00s."
+  },
+  "A duração deve usar segundos inteiros.": {
+    "en": "Duration must use whole seconds.",
+    "es": "La duración debe expresarse en segundos enteros."
+  },
+  "A edição informada não existe.": {
+    "en": "The specified edition does not exist.",
+    "es": "La edición indicada no existe."
+  },
+  "A nova senha deve ter pelo menos 6 caracteres, até 72 bytes, e as duas senhas devem ser iguais.": {
+    "en": "The new password must have at least 6 characters, up to 72 bytes, and both passwords must match.",
+    "es": "La nueva contraseña debe tener al menos 6 caracteres, hasta 72 bytes, y ambas contraseñas deben coincidir."
+  },
+  "A senha deve ter pelo menos 6 caracteres, até 72 bytes, e as duas senhas devem ser iguais. Confira os dados.": {
+    "en": "The password must have at least 6 characters, up to 72 bytes, and both passwords must match. Check your details.",
+    "es": "La contraseña debe tener al menos 6 caracteres, hasta 72 bytes, y ambas contraseñas deben coincidir. Revisa los datos."
+  },
+  "A senha foi alterada, mas não foi possível enviar o aviso por e-mail.": {
+    "en": "Your password was changed, but the email notification could not be sent.",
+    "es": "La contraseña se cambió, pero no se pudo enviar el aviso por correo."
+  },
+  "A sinopse deve ter pelo menos 10 caracteres.": {
+    "en": "The synopsis must be at least 10 characters.",
+    "es": "La sinopsis debe tener al menos 10 caracteres."
+  },
+  "Abrir menu": {
+    "en": "Open menu",
+    "es": "Abrir menú"
+  },
+  "Acessibilidade": {
+    "en": "Accessibility",
+    "es": "Accesibilidad"
+  },
+  "Acesso restrito": {
+    "en": "Restricted access",
+    "es": "Acceso restringido"
+  },
+  "Adicione as informações e o link externo da produção.": {
+    "en": "Add the production details and external link.",
+    "es": "Añade los datos y el enlace externo de la producción."
+  },
+  "Adicione um ano e selecione os três vencedores.": {
+    "en": "Add a year and select the three winners.",
+    "es": "Añade un año y selecciona los tres ganadores."
+  },
+  "Administrador": {
+    "en": "Administrator",
+    "es": "Administrador"
+  },
+  "Administração": {
+    "en": "Administration",
+    "es": "Administración"
+  },
+  "Agora você pode entrar com sua nova senha.": {
+    "en": "You can now sign in with your new password.",
+    "es": "Ahora puedes iniciar sesión con tu nueva contraseña."
+  },
+  "Aguarde pelo menos 60 segundos entre envios.": {
+    "en": "Wait at least 60 seconds between requests.",
+    "es": "Espera al menos 60 segundos entre envíos."
+  },
+  "Aguarde pelo menos 60 segundos entre envios. Confira sua caixa de entrada e o spam.": {
+    "en": "Wait at least 60 seconds between requests. Check your inbox and spam folder.",
+    "es": "Espera al menos 60 segundos entre envíos. Revisa tu bandeja de entrada y el correo no deseado."
+  },
+  "Aguarde...": {
+    "en": "Please wait...",
+    "es": "Espera..."
+  },
+  "Ainda não tem conta?": {
+    "en": "Don't have an account yet?",
+    "es": "¿Todavía no tienes cuenta?"
+  },
+  "Alterar o idioma recarrega a página. Salve alterações de formulários antes de continuar.": {
+    "en": "Changing the language reloads the page. Save form changes before continuing.",
+    "es": "Cambiar el idioma recarga la página. Guarda los cambios de formularios antes de continuar."
+  },
+  "Alterar senha": {
+    "en": "Change password",
+    "es": "Cambiar contraseña"
+  },
+  "Alterar tipo": {
+    "en": "Change role",
+    "es": "Cambiar rol"
+  },
+  "Animação": {
+    "en": "Animation",
+    "es": "Animación"
+  },
+  "Ano *": {
+    "en": "Year *",
+    "es": "Año *"
+  },
+  "Ano da edição *": {
+    "en": "Edition year *",
+    "es": "Año de la edición *"
+  },
+  "Ano do filme": {
+    "en": "Film year",
+    "es": "Año de la película"
+  },
+  "Ano inválido": {
+    "en": "Invalid year",
+    "es": "Año no válido"
+  },
+  "Anterior": {
+    "en": "Previous",
+    "es": "Anterior"
+  },
+  "Aparência": {
+    "en": "Appearance",
+    "es": "Apariencia"
+  },
+  "Arquivo da capa": {
+    "en": "Cover file",
+    "es": "Archivo de portada"
+  },
+  "As próximas premiações aparecem aqui": {
+    "en": "Upcoming awards will appear here",
+    "es": "Las próximas premiaciones aparecerán aquí"
+  },
+  "Assistir": {
+    "en": "Watch",
+    "es": "Ver"
+  },
+  "Ativar": {
+    "en": "Enable",
+    "es": "Activar"
+  },
+  "Ativar Libras": {
+    "en": "Enable Libras",
+    "es": "Activar Libras"
+  },
+  "Atividade": {
+    "en": "Activity",
+    "es": "Actividad"
+  },
+  "Ativo": {
+    "en": "Active",
+    "es": "Activo"
+  },
+  "Atualizada em": {
+    "en": "Updated on",
+    "es": "Actualizada el"
+  },
+  "Atualizar avaliação": {
+    "en": "Update review",
+    "es": "Actualizar reseña"
+  },
+  "Atualize a página e tente novamente.": {
+    "en": "Refresh the page and try again.",
+    "es": "Actualiza la página y vuelve a intentarlo."
+  },
+  "Atualize o ano ou os vencedores desta gincana.": {
+    "en": "Update the year or winners of this competition.",
+    "es": "Actualiza el año o los ganadores de esta competición."
+  },
+  "Atualize os dados de": {
+    "en": "Update the details for",
+    "es": "Actualiza los datos de"
+  },
+  "Atualize sua avaliação": {
+    "en": "Update your review",
+    "es": "Actualiza tu reseña"
+  },
+  "Até 300 caracteres. Mantenha o respeito.": {
+    "en": "Up to 300 characters. Be respectful.",
+    "es": "Hasta 300 caracteres. Mantén el respeto."
+  },
+  "Aumentar fonte": {
+    "en": "Increase font size",
+    "es": "Aumentar tamaño de letra"
+  },
+  "Avaliação excluída.": {
+    "en": "Review deleted.",
+    "es": "Reseña eliminada."
+  },
+  "Avaliação ocultada.": {
+    "en": "Review hidden.",
+    "es": "Reseña ocultada."
+  },
+  "Avaliação publicada.": {
+    "en": "Review published.",
+    "es": "Reseña publicada."
+  },
+  "Avaliações": {
+    "en": "Reviews",
+    "es": "Reseñas"
+  },
+  "Avaliações da comunidade": {
+    "en": "Community reviews",
+    "es": "Reseñas de la comunidad"
+  },
+  "Avaliações publicadas": {
+    "en": "Published reviews",
+    "es": "Reseñas publicadas"
+  },
+  "Avalie este filme": {
+    "en": "Review this film",
+    "es": "Reseña esta película"
+  },
+  "Ação": {
+    "en": "Action",
+    "es": "Acción"
+  },
+  "Ações": {
+    "en": "Actions",
+    "es": "Acciones"
+  },
+  "Bem-vindo de volta": {
+    "en": "Welcome back",
+    "es": "Bienvenido de nuevo"
+  },
+  "Bem-vindo(a), {nome}!": {
+    "en": "Welcome, {nome}!",
+    "es": "¡Te damos la bienvenida, {nome}!"
+  },
+  "Biografia": {
+    "en": "Bio",
+    "es": "Biografía"
+  },
+  "Buscar": {
+    "en": "Search",
+    "es": "Buscar"
+  },
+  "Buscar pelo título": {
+    "en": "Search by title",
+    "es": "Buscar por título"
+  },
+  "Buscar por nome ou @usuário": {
+    "en": "Search by name or @username",
+    "es": "Buscar por nombre o @usuario"
+  },
+  "Buscar por nome ou e-mail": {
+    "en": "Search by name or email",
+    "es": "Buscar por nombre o correo electrónico"
+  },
+  "Cadastrar": {
+    "en": "Register",
+    "es": "Registrar"
+  },
+  "Cadastrar edição": {
+    "en": "Add edition",
+    "es": "Registrar edición"
+  },
+  "Cadastrar filme": {
+    "en": "Add film",
+    "es": "Registrar película"
+  },
+  "Cadastrar primeira edição": {
+    "en": "Add first edition",
+    "es": "Registrar primera edición"
+  },
+  "Cadastrar primeiro filme": {
+    "en": "Add first film",
+    "es": "Registrar primera película"
+  },
+  "Cadastre pelo menos três filmes do ano da edição para montar o pódio.": {
+    "en": "Register at least three films from the edition year to build the podium.",
+    "es": "Registra al menos tres películas del año de la edición para formar el podio."
+  },
+  "Cadastre, edite, ative ou exclua.": {
+    "en": "Add, edit, enable or delete.",
+    "es": "Registra, edita, activa o elimina."
+  },
+  "Cadastre-se": {
+    "en": "Sign up",
+    "es": "Regístrate"
+  },
+  "Cadastro": {
+    "en": "Registration",
+    "es": "Registro"
+  },
+  "Cadastro realizado! Confira seu e-mail e confirme o endereço antes de entrar.": {
+    "en": "Registration completed! Check your email and confirm your address before signing in.",
+    "es": "¡Registro completado! Revisa tu correo y confirma tu dirección antes de iniciar sesión."
+  },
+  "Cadastro realizado! Digite o código recebido por e-mail.": {
+    "en": "Registration completed! Enter the code received by email.",
+    "es": "¡Registro realizado! Introduce el código recibido por correo."
+  },
+  "Cadastro realizado. Agora você pode entrar.": {
+    "en": "Registration complete. You can now sign in.",
+    "es": "Registro completado. Ya puedes iniciar sesión."
+  },
+  "Cancelar": {
+    "en": "Cancel",
+    "es": "Cancelar"
+  },
+  "Capa atual": {
+    "en": "Current cover",
+    "es": "Portada actual"
+  },
+  "Capa de {titulo}": {
+    "en": "Cover of {titulo}",
+    "es": "Portada de {titulo}"
+  },
+  "Carregando VLibras…": {
+    "en": "Loading VLibras…",
+    "es": "Cargando VLibras…"
+  },
+  "Carregando filmes do ano selecionado…": {
+    "en": "Loading films for the selected year…",
+    "es": "Cargando películas del año seleccionado…"
+  },
+  "Catálogo": {
+    "en": "Catalog",
+    "es": "Catálogo"
+  },
+  "Comentário (opcional)": {
+    "en": "Comment (optional)",
+    "es": "Comentario (opcional)"
+  },
+  "Como funciona o ranking": {
+    "en": "How the ranking works",
+    "es": "Cómo funciona la clasificación"
+  },
+  "Comunidade": {
+    "en": "Community",
+    "es": "Comunidad"
+  },
+  "Comédia": {
+    "en": "Comedy",
+    "es": "Comedia"
+  },
+  "Concluir": {
+    "en": "Done",
+    "es": "Listo"
+  },
+  "Configurações": {
+    "en": "Settings",
+    "es": "Configuración"
+  },
+  "Confira os dados do cadastro pendente.": {
+    "en": "Check the details of your pending registration.",
+    "es": "Revisa los datos del registro pendiente."
+  },
+  "Confira os dados do perfil.": {
+    "en": "Check your profile details.",
+    "es": "Revisa los datos del perfil."
+  },
+  "Confira os dados. A senha deve ter 6 caracteres ou mais e as duas senhas devem ser iguais.": {
+    "en": "Check your details. The password must be at least 6 characters and both passwords must match.",
+    "es": "Comprueba los datos. La contraseña debe tener al menos 6 caracteres y ambas deben coincidir."
+  },
+  "Confirmar e-mail": {
+    "en": "Confirm email",
+    "es": "Confirmar correo electrónico"
+  },
+  "Confirmar nova senha": {
+    "en": "Confirm new password",
+    "es": "Confirmar nueva contraseña"
+  },
+  "Confirme seu e-mail - IFCine": {
+    "en": "Confirm your email - IFCine",
+    "es": "Confirma tu correo electrónico - IFCine"
+  },
+  "Confirme seu e-mail antes de entrar. Se necessário, reenvie o código.": {
+    "en": "Verify your email before signing in. Resend the code if needed.",
+    "es": "Verifica tu correo antes de iniciar sesión. Reenvía el código si es necesario."
+  },
+  "Confirme seu e-mail antes de entrar. Se necessário, solicite um novo link.": {
+    "en": "Confirm your email before signing in. Request a new link if necessary.",
+    "es": "Confirma tu correo antes de iniciar sesión. Si es necesario, solicita un nuevo enlace."
+  },
+  "Conta criada em": {
+    "en": "Account created on",
+    "es": "Cuenta creada el"
+  },
+  "Conte o que achou": {
+    "en": "Share what you thought",
+    "es": "Cuéntanos qué te pareció"
+  },
+  "Controle contas e permissões.": {
+    "en": "Manage accounts and permissions.",
+    "es": "Gestiona cuentas y permisos."
+  },
+  "Criar conta": {
+    "en": "Create account",
+    "es": "Crear cuenta"
+  },
+  "Crie sua conta": {
+    "en": "Create your account",
+    "es": "Crea tu cuenta"
+  },
+  "Curtas premiados": {
+    "en": "Award-winning shorts",
+    "es": "Cortometrajes premiados"
+  },
+  "Código de seis dígitos": {
+    "en": "Six-digit code",
+    "es": "Código de seis dígitos"
+  },
+  "Código incorreto, expirado ou limite de tentativas atingido. Solicite outro código.": {
+    "en": "Incorrect or expired code, or attempt limit reached. Request another code.",
+    "es": "Código incorrecto, caducado o límite de intentos alcanzado. Solicita otro código."
+  },
+  "De 0min01s a 5min00s.": {
+    "en": "From 0min01s to 5min00s.",
+    "es": "De 0min01s a 5min00s."
+  },
+  "De 3 a 24 letras sem acento, números ou _. Obrigatório para perfil público.": {
+    "en": "3 to 24 unaccented letters, numbers or _. Required for a public profile.",
+    "es": "De 3 a 24 letras sin acento, números o _. Obligatorio para el perfil público."
+  },
+  "Desativar": {
+    "en": "Disable",
+    "es": "Desactivar"
+  },
+  "Desativar Libras": {
+    "en": "Disable Libras",
+    "es": "Desactivar Libras"
+  },
+  "Desativar Libras recarrega a página para encerrar o serviço.": {
+    "en": "Disabling Libras reloads the page to stop the service.",
+    "es": "Desactivar Libras recarga la página para detener el servicio."
+  },
+  "Destaques": {
+    "en": "Highlights",
+    "es": "Destacados"
+  },
+  "Digite a senha utilizada no cadastro para confirmar seu endereço.": {
+    "en": "Enter the password used during registration to confirm your address.",
+    "es": "Introduce la contraseña utilizada en el registro para confirmar tu dirección."
+  },
+  "Digite este código na tela de confirmação do IFCine.": {
+    "en": "Enter this code on the IFCine verification page.",
+    "es": "Introduce este código en la pantalla de confirmación de IFCine."
+  },
+  "Digite este código na tela de recuperação do IFCine.": {
+    "en": "Enter this code on the IFCine recovery page.",
+    "es": "Introduce este código en la pantalla de recuperación de IFCine."
+  },
+  "Digite o código enviado para:": {
+    "en": "Enter the code sent to:",
+    "es": "Introduce el código enviado a:"
+  },
+  "Diminuir fonte": {
+    "en": "Decrease font size",
+    "es": "Disminuir tamaño de letra"
+  },
+  "Direção": {
+    "en": "Director",
+    "es": "Dirección"
+  },
+  "Direção:": {
+    "en": "Director:",
+    "es": "Dirección:"
+  },
+  "Drama": {
+    "en": "Drama",
+    "es": "Drama"
+  },
+  "Duração *": {
+    "en": "Duration *",
+    "es": "Duración *"
+  },
+  "E-mail": {
+    "en": "Email",
+    "es": "Correo electrónico"
+  },
+  "E-mail confirmado com sucesso! Agora você pode entrar.": {
+    "en": "Email confirmed! You can now sign in.",
+    "es": "¡Correo confirmado! Ya puedes iniciar sesión."
+  },
+  "E-mail ou senha inválidos, ou conta desativada.": {
+    "en": "Invalid email or password, or disabled account.",
+    "es": "Correo o contraseña incorrectos, o cuenta desactivada."
+  },
+  "E-mail verificado": {
+    "en": "Verified email",
+    "es": "Correo verificado"
+  },
+  "Editar": {
+    "en": "Edit",
+    "es": "Editar"
+  },
+  "Editar edição": {
+    "en": "Edit edition",
+    "es": "Editar edición"
+  },
+  "Editar filme": {
+    "en": "Edit film",
+    "es": "Editar película"
+  },
+  "Editar perfil": {
+    "en": "Edit profile",
+    "es": "Editar perfil"
+  },
+  "Edite o conteúdo e controle o que aparece para o usuário.": {
+    "en": "Edit content and control what users see.",
+    "es": "Edita el contenido y controla lo que ve el usuario."
+  },
+  "Edição atualizada com sucesso.": {
+    "en": "Edition updated successfully.",
+    "es": "Edición actualizada correctamente."
+  },
+  "Edição cadastrada com sucesso.": {
+    "en": "Edition registered successfully.",
+    "es": "Edición registrada correctamente."
+  },
+  "Edição excluída. Os filmes continuam no catálogo.": {
+    "en": "Edition deleted. The films remain in the catalog.",
+    "es": "Edición eliminada. Las películas siguen en el catálogo."
+  },
+  "Edição não encontrada": {
+    "en": "Edition not found",
+    "es": "Edición no encontrada"
+  },
+  "Edição/ano": {
+    "en": "Edition/year",
+    "es": "Edición/año"
+  },
+  "Edição/ano da gincana": {
+    "en": "Competition edition/year",
+    "es": "Edición/año de la competición"
+  },
+  "Encontre pessoas que compartilham seu interesse por cinema.": {
+    "en": "Find people who share your interest in cinema.",
+    "es": "Encuentra personas que comparten tu interés por el cine."
+  },
+  "Endereço público": {
+    "en": "Public address",
+    "es": "Dirección pública"
+  },
+  "Entrar": {
+    "en": "Sign in",
+    "es": "Iniciar sesión"
+  },
+  "Entrar para avaliar": {
+    "en": "Sign in to review",
+    "es": "Iniciar sesión para reseñar"
+  },
+  "Entre aqui": {
+    "en": "Sign in here",
+    "es": "Entra aquí"
+  },
+  "Entre na sua conta para dar uma nota e escrever um comentário.": {
+    "en": "Sign in to rate the film and write a comment.",
+    "es": "Inicia sesión para puntuar y escribir un comentario."
+  },
+  "Entre no IFCine": {
+    "en": "Sign in to IFCine",
+    "es": "Inicia sesión en IFCine"
+  },
+  "Entre para avaliar filmes e acessar seu histórico.": {
+    "en": "Sign in to review films and access your history.",
+    "es": "Inicia sesión para reseñar películas y acceder a tu historial."
+  },
+  "Enviar código de recuperação": {
+    "en": "Send recovery code",
+    "es": "Enviar código de recuperación"
+  },
+  "Enviar novo link": {
+    "en": "Send new link",
+    "es": "Enviar nuevo enlace"
+  },
+  "Envie uma capa JPG, JPEG, PNG ou WebP.": {
+    "en": "Upload a JPG, JPEG, PNG or WebP cover.",
+    "es": "Envía una portada JPG, JPEG, PNG o WebP."
+  },
+  "Envie uma imagem JPG, JPEG, PNG ou WebP de até 5 MB.": {
+    "en": "Upload a JPG, JPEG, PNG or WebP image up to 5 MB.",
+    "es": "Envía una imagen JPG, JPEG, PNG o WebP de hasta 5 MB."
+  },
+  "Envie uma imagem JPG, PNG ou WebP de até 2 MB.": {
+    "en": "Upload a JPG, PNG or WebP image up to 2 MB.",
+    "es": "Sube una imagen JPG, PNG o WebP de hasta 2 MB."
+  },
+  "Erro inesperado": {
+    "en": "Unexpected error",
+    "es": "Error inesperado"
+  },
+  "Erro na edição": {
+    "en": "Edition error",
+    "es": "Error en la edición"
+  },
+  "Erro nas avaliações": {
+    "en": "Review error",
+    "es": "Error en las reseñas"
+  },
+  "Erro nas gincanas": {
+    "en": "Competition error",
+    "es": "Error en las competiciones"
+  },
+  "Erro no catálogo": {
+    "en": "Catalog error",
+    "es": "Error en el catálogo"
+  },
+  "Erro no painel": {
+    "en": "Dashboard error",
+    "es": "Error en el panel"
+  },
+  "Erro no perfil": {
+    "en": "Profile error",
+    "es": "Error en el perfil"
+  },
+  "Erro nos destaques": {
+    "en": "Highlights error",
+    "es": "Error en destacados"
+  },
+  "Erro nos filmes": {
+    "en": "Film error",
+    "es": "Error en las películas"
+  },
+  "Erro nos usuários": {
+    "en": "User error",
+    "es": "Error en los usuarios"
+  },
+  "Escolha até quatro filmes para destacar no perfil.": {
+    "en": "Choose up to four films to feature on your profile.",
+    "es": "Elige hasta cuatro películas para destacar en tu perfil."
+  },
+  "Escolha de 0,5 a 5 estrelas, em intervalos de 0,5, e escreva no máximo 800 caracteres.": {
+    "en": "Choose 0.5 to 5 stars in 0.5 increments and write no more than 800 characters.",
+    "es": "Elige de 0,5 a 5 estrellas en intervalos de 0,5 y escribe un máximo de 800 caracteres."
+  },
+  "Escolha de 0,5 a 5 estrelas, em intervalos de 0,5.": {
+    "en": "Choose 0.5 to 5 stars in 0.5 increments.",
+    "es": "Elige de 0,5 a 5 estrellas en intervalos de 0,5."
+  },
+  "Escolha do público": {
+    "en": "Audience choice",
+    "es": "Elección del público"
+  },
+  "Escolha sua nota": {
+    "en": "Choose your rating",
+    "es": "Elige tu puntuación"
+  },
+  "Escolha sua nova senha e confirme-a abaixo.": {
+    "en": "Choose your new password and confirm it below.",
+    "es": "Elige tu nueva contraseña y confírmala abajo."
+  },
+  "Esqueci minha senha": {
+    "en": "Forgot my password",
+    "es": "Olvidé mi contraseña"
+  },
+  "Esse filme não está disponível.": {
+    "en": "This film is unavailable.",
+    "es": "Esta película no está disponible."
+  },
+  "Esta conta não possui acesso administrativo.": {
+    "en": "This account does not have administrative access.",
+    "es": "Esta cuenta no tiene acceso administrativo."
+  },
+  "Esta edição possui um vencedor que não pertence ao ano informado ou está indisponível. Selecione os filmes desse ano para atualizar o pódio.": {
+    "en": "This edition has a winner from another year or an unavailable film. Select films from this year to update the podium.",
+    "es": "Esta edición tiene un ganador de otro año o no disponible. Selecciona películas de este año para actualizar el podio."
+  },
+  "Esta opção está disponível apenas para usuários comuns.": {
+    "en": "This option is only available to regular users.",
+    "es": "Esta opción solo está disponible para usuarios comunes."
+  },
+  "Esta produção está fora do catálogo.": {
+    "en": "This production is not in the catalog.",
+    "es": "Esta producción no está en el catálogo."
+  },
+  "Este filme é ganhador de uma gincana. Edite ou exclua a edição antes de excluir o filme.": {
+    "en": "This film is a competition winner. Edit or delete the edition before deleting the film.",
+    "es": "Esta película es ganadora de una competición. Edita o elimina la edición antes de eliminar la película."
+  },
+  "Este filme é vencedor de uma gincana de outro ano. Ajuste a edição antes de alterar o ano do filme.": {
+    "en": "This film won a competition in another year. Update the edition before changing the film year.",
+    "es": "Esta película ganó una competición de otro año. Ajusta la edición antes de cambiar el año de la película."
+  },
+  "Este nome de usuário já está em uso.": {
+    "en": "This username is already taken.",
+    "es": "Este nombre de usuario ya está en uso."
+  },
+  "Este perfil não está disponível.": {
+    "en": "This profile is not available.",
+    "es": "Este perfil no está disponible."
+  },
+  "Ex.: Gincana 2026": {
+    "en": "E.g.: Competition 2026",
+    "es": "Ej.: Competición 2026"
+  },
+  "Excluir": {
+    "en": "Delete",
+    "es": "Eliminar"
+  },
+  "Excluir edição": {
+    "en": "Delete edition",
+    "es": "Eliminar edición"
+  },
+  "Excluir esta avaliação?": {
+    "en": "Delete this review?",
+    "es": "¿Eliminar esta reseña?"
+  },
+  "Excluir esta conta e todas as suas avaliações e vínculos? Esta ação não pode ser desfeita.": {
+    "en": "Delete this account and all its reviews and connections? This cannot be undone.",
+    "es": "¿Eliminar esta cuenta y todas sus reseñas y vínculos? Esta acción no se puede deshacer."
+  },
+  "Excluir esta edição da gincana? Os filmes serão mantidos.": {
+    "en": "Delete this competition edition? The films will be kept.",
+    "es": "¿Eliminar esta edición de la competición? Las películas se conservarán."
+  },
+  "Excluir este filme e todas as avaliações dele?": {
+    "en": "Delete this film and all its reviews?",
+    "es": "¿Eliminar esta película y todas sus reseñas?"
+  },
+  "Exclusão pendente": {
+    "en": "Deletion pending",
+    "es": "Eliminación pendiente"
+  },
+  "Exibir este filme no catálogo": {
+    "en": "Show this film in the catalog",
+    "es": "Mostrar esta película en el catálogo"
+  },
+  "Explore o catálogo e deixe suas estrelas.": {
+    "en": "Explore the catalog and leave a star rating.",
+    "es": "Explora el catálogo y deja tu puntuación."
+  },
+  "Explore o catálogo e dê sua primeira nota.": {
+    "en": "Explore the catalog and give your first rating.",
+    "es": "Explora el catálogo y da tu primera puntuación."
+  },
+  "Favoritos": {
+    "en": "Favorites",
+    "es": "Favoritos"
+  },
+  "Faça login para continuar.": {
+    "en": "Sign in to continue.",
+    "es": "Inicia sesión para continuar."
+  },
+  "Faça o login administrativo.": {
+    "en": "Sign in as an administrator.",
+    "es": "Inicia sesión como administrador."
+  },
+  "Faça parte": {
+    "en": "Join us",
+    "es": "Únete"
+  },
+  "Fechar": {
+    "en": "Close",
+    "es": "Cerrar"
+  },
+  "Ficção Científica": {
+    "en": "Science fiction",
+    "es": "Ciencia ficción"
+  },
+  "Filme ativado.": {
+    "en": "Film enabled.",
+    "es": "Película activada."
+  },
+  "Filme atualizado com sucesso.": {
+    "en": "Film updated successfully.",
+    "es": "Película actualizada correctamente."
+  },
+  "Filme cadastrado com sucesso.": {
+    "en": "Film registered successfully.",
+    "es": "Película registrada correctamente."
+  },
+  "Filme desativado.": {
+    "en": "Film disabled.",
+    "es": "Película desactivada."
+  },
+  "Filme e suas avaliações foram excluídos.": {
+    "en": "The film and its reviews were deleted.",
+    "es": "Se eliminaron la película y sus reseñas."
+  },
+  "Filme indisponível": {
+    "en": "Film unavailable",
+    "es": "Película no disponible"
+  },
+  "Filme inválido para avaliação.": {
+    "en": "Invalid film for review.",
+    "es": "Película no válida para reseñar."
+  },
+  "Filme não encontrado": {
+    "en": "Film not found",
+    "es": "Película no encontrada"
+  },
+  "Filme removido da sua lista.": {
+    "en": "Film removed from your watchlist.",
+    "es": "Película eliminada de tu lista."
+  },
+  "Filme salvo na sua lista.": {
+    "en": "Film saved to your watchlist.",
+    "es": "Película guardada en tu lista."
+  },
+  "Filme {numero}": {
+    "en": "Film {numero}",
+    "es": "Película {numero}"
+  },
+  "Filmes": {
+    "en": "Films",
+    "es": "Películas"
+  },
+  "Filmes ativos": {
+    "en": "Active films",
+    "es": "Películas activas"
+  },
+  "Filmes cadastrados": {
+    "en": "Registered films",
+    "es": "Películas registradas"
+  },
+  "Filmes em cartaz": {
+    "en": "Films on show",
+    "es": "Películas en cartelera"
+  },
+  "Filmes favoritos": {
+    "en": "Favorite films",
+    "es": "Películas favoritas"
+  },
+  "Filmes mais bem avaliados": {
+    "en": "Top-rated films",
+    "es": "Películas mejor valoradas"
+  },
+  "Fonte padrão": {
+    "en": "Default font size",
+    "es": "Tamaño de letra predeterminado"
+  },
+  "Foto de capa": {
+    "en": "Cover photo",
+    "es": "Foto de portada"
+  },
+  "Foto de perfil": {
+    "en": "Profile picture",
+    "es": "Foto de perfil"
+  },
+  "Ganhadores da Gincana": {
+    "en": "Competition winners",
+    "es": "Ganadores de la competición"
+  },
+  "Gerenciar filmes": {
+    "en": "Manage films",
+    "es": "Gestionar películas"
+  },
+  "Gerenciar usuários": {
+    "en": "Manage users",
+    "es": "Gestionar usuarios"
+  },
+  "Gerencie contas, permissões e exclusões.": {
+    "en": "Manage accounts, permissions and deletions.",
+    "es": "Gestiona cuentas, permisos y eliminaciones."
+  },
+  "Gerencie o conteúdo e a comunidade do IFCine.": {
+    "en": "Manage IFCine content and community.",
+    "es": "Gestiona el contenido y la comunidad de IFCine."
+  },
+  "Gerencie o pódio de cada edição.": {
+    "en": "Manage each edition's podium.",
+    "es": "Gestiona el podio de cada edición."
+  },
+  "Gerencie os três vencedores de cada edição.": {
+    "en": "Manage the three winners of each edition.",
+    "es": "Gestiona los tres ganadores de cada edición."
+  },
+  "Gincana": {
+    "en": "Competition",
+    "es": "Competición"
+  },
+  "Gincanas": {
+    "en": "Competitions",
+    "es": "Competiciones"
+  },
+  "Gênero": {
+    "en": "Genre",
+    "es": "Género"
+  },
+  "Gênero *": {
+    "en": "Genre *",
+    "es": "Género *"
+  },
+  "Gêneros favoritos": {
+    "en": "Favorite genres",
+    "es": "Géneros favoritos"
+  },
+  "Histórico de avaliações": {
+    "en": "Review history",
+    "es": "Historial de reseñas"
+  },
+  "IFCine: catálogo de filmes e curtas do IFSul.": {
+    "en": "IFCine: IFSul film and short film catalog.",
+    "es": "IFCine: catálogo de películas y cortometrajes de IFSul."
+  },
+  "Idioma": {
+    "en": "Language",
+    "es": "Idioma"
+  },
+  "Inativo": {
+    "en": "Inactive",
+    "es": "Inactivo"
+  },
+  "Informe o ano da edição, sem ultrapassar o ano atual.": {
+    "en": "Enter the edition year, no later than the current year.",
+    "es": "Introduce el año de la edición, sin superar el año actual."
+  },
+  "Informe o e-mail da sua conta para solicitar um código de recuperação.": {
+    "en": "Enter your account email to request a recovery code.",
+    "es": "Introduce el correo de tu cuenta para solicitar un código de recuperación."
+  },
+  "Informe os dados do seu cadastro para solicitar um novo link.": {
+    "en": "Enter your registration details to request a new link.",
+    "es": "Introduce los datos de tu registro para solicitar un nuevo enlace."
+  },
+  "Informe seu e-mail e sua senha de cadastro para solicitar um código.": {
+    "en": "Enter your registration email and password to request a code.",
+    "es": "Introduce tu correo y contraseña de registro para solicitar un código."
+  },
+  "Informe um ano válido para carregar os filmes.": {
+    "en": "Enter a valid year to load films.",
+    "es": "Introduce un año válido para cargar las películas."
+  },
+  "Informe um ano válido, sem ultrapassar o ano atual.": {
+    "en": "Enter a valid year no later than the current year.",
+    "es": "Introduce un año válido que no supere el año actual."
+  },
+  "Informe um e-mail válido.": {
+    "en": "Enter a valid email address.",
+    "es": "Introduce un correo válido."
+  },
+  "Informe um link válido, começando com http:// ou https://.": {
+    "en": "Enter a valid link starting with http:// or https://.",
+    "es": "Introduce un enlace válido que empiece por http:// o https://."
+  },
+  "Informe um título válido.": {
+    "en": "Enter a valid title.",
+    "es": "Introduce un título válido."
+  },
+  "Informe uma duração maior que zero e de até 5min00s, com minutos de 0 a 5 e segundos de 0 a 59.": {
+    "en": "Enter a duration greater than zero and up to 5min00s, with minutes from 0 to 5 and seconds from 0 to 59.",
+    "es": "Introduce una duración mayor que cero y de hasta 5min00s, con minutos de 0 a 5 y segundos de 0 a 59."
+  },
+  "Ir para o catálogo": {
+    "en": "Go to catalog",
+    "es": "Ir al catálogo"
+  },
+  "Ir para o painel administrativo": {
+    "en": "Go to admin dashboard",
+    "es": "Ir al panel administrativo"
+  },
+  "JPG, JPEG, PNG ou WebP, até 5 MB. Ao editar, deixe vazio para manter a capa atual. Se houver erro no formulário, selecione o arquivo novamente.": {
+    "en": "JPG, JPEG, PNG or WebP, up to 5 MB. When editing, leave blank to keep the current cover. If the form has an error, select the file again.",
+    "es": "JPG, JPEG, PNG o WebP, hasta 5 MB. Al editar, deja vacío para conservar la portada actual. Si hay un error, selecciona el archivo de nuevo."
+  },
+  "JPG, PNG ou WebP, até 2 MB. Evite fotos com dados pessoais.": {
+    "en": "JPG, PNG or WebP, up to 2 MB. Avoid photos with personal data.",
+    "es": "JPG, PNG o WebP, hasta 2 MB. Evita fotos con datos personales."
+  },
+  "Já existe uma conta com esse e-mail.": {
+    "en": "An account with this email already exists.",
+    "es": "Ya existe una cuenta con este correo electrónico."
+  },
+  "Já existe uma edição cadastrada com esse ano.": {
+    "en": "An edition is already registered for that year.",
+    "es": "Ya existe una edición registrada para ese año."
+  },
+  "Já tem conta?": {
+    "en": "Already have an account?",
+    "es": "¿Ya tienes cuenta?"
+  },
+  "Limpar filtros": {
+    "en": "Clear filters",
+    "es": "Borrar filtros"
+  },
+  "Link externo para assistir *": {
+    "en": "External viewing link *",
+    "es": "Enlace externo para ver *"
+  },
+  "Link inválido ou expirado. Solicite um novo e-mail de confirmação.": {
+    "en": "Invalid or expired link. Request a new confirmation email.",
+    "es": "Enlace inválido o caducado. Solicita un nuevo correo de confirmación."
+  },
+  "Login administrativo": {
+    "en": "Admin sign-in",
+    "es": "Inicio de sesión administrativo"
+  },
+  "Mais bem avaliados": {
+    "en": "Top rated",
+    "es": "Mejor valoradas"
+  },
+  "Meu perfil": {
+    "en": "My profile",
+    "es": "Mi perfil"
+  },
+  "Minutos": {
+    "en": "Minutes",
+    "es": "Minutos"
+  },
+  "Moderar avaliações": {
+    "en": "Moderate reviews",
+    "es": "Moderar reseñas"
+  },
+  "Moderação": {
+    "en": "Moderation",
+    "es": "Moderación"
+  },
+  "Mostrando filmes de {ano}.": {
+    "en": "Showing films from {ano}.",
+    "es": "Mostrando películas de {ano}."
+  },
+  "Mostrar": {
+    "en": "Show",
+    "es": "Mostrar"
+  },
+  "Mostrar senha": {
+    "en": "Show password",
+    "es": "Mostrar contraseña"
+  },
+  "Muitas tentativas. Aguarde e tente novamente.": {
+    "en": "Too many attempts. Wait and try again.",
+    "es": "Demasiados intentos. Espera y vuelve a intentarlo."
+  },
+  "Máximo de 800 caracteres. Críticas são bem-vindas, mas evite palavrões, ofensas e discursos de ódio.": {
+    "en": "Maximum 800 characters. Criticism is welcome, but avoid profanity, insults and hate speech.",
+    "es": "Máximo de 800 caracteres. Las críticas son bienvenidas, pero evita insultos, groserías y discursos de odio."
+  },
+  "Média de notas": {
+    "en": "Average rating",
+    "es": "Puntuación media"
+  },
+  "Nenhum": {
+    "en": "None",
+    "es": "Ninguno"
+  },
+  "Nenhum filme cadastrado": {
+    "en": "No films registered",
+    "es": "No hay películas registradas"
+  },
+  "Nenhum filme cadastrado em {ano}.": {
+    "en": "No films registered in {ano}.",
+    "es": "No hay películas registradas en {ano}."
+  },
+  "Nenhum filme encontrado": {
+    "en": "No films found",
+    "es": "No se encontraron películas"
+  },
+  "Nenhum filme favorito selecionado.": {
+    "en": "No favorite films selected.",
+    "es": "No se han seleccionado películas favoritas."
+  },
+  "Nenhum pódio completo disponível para este ano.": {
+    "en": "No complete podium available for this year.",
+    "es": "No hay un podio completo disponible para este año."
+  },
+  "Nenhum usuário encontrado.": {
+    "en": "No users found.",
+    "es": "No se encontraron usuarios."
+  },
+  "Nenhuma avaliação ainda": {
+    "en": "No reviews yet",
+    "es": "Aún no hay reseñas"
+  },
+  "Nenhuma avaliação registrada": {
+    "en": "No reviews registered",
+    "es": "No hay reseñas registradas"
+  },
+  "Nenhuma edição cadastrada": {
+    "en": "No editions registered",
+    "es": "No hay ediciones registradas"
+  },
+  "Nenhuma edição encontrada para esse ano": {
+    "en": "No edition found for this year",
+    "es": "No se encontró edición para ese año"
+  },
+  "Nome": {
+    "en": "Name",
+    "es": "Nombre"
+  },
+  "Nome de usuário": {
+    "en": "Username",
+    "es": "Nombre de usuario"
+  },
+  "Nova capa selecionada": {
+    "en": "New cover selected",
+    "es": "Nueva portada seleccionada"
+  },
+  "Nova edição": {
+    "en": "New edition",
+    "es": "Nueva edición"
+  },
+  "Nova senha": {
+    "en": "New password",
+    "es": "Nueva contraseña"
+  },
+  "Novo código enviado.": {
+    "en": "New code sent.",
+    "es": "Nuevo código enviado."
+  },
+  "Novo filme": {
+    "en": "New film",
+    "es": "Nueva película"
+  },
+  "Não foi possível abrir esse filme.": {
+    "en": "Could not open this film.",
+    "es": "No se pudo abrir esta película."
+  },
+  "Não foi possível abrir esta edição.": {
+    "en": "Could not open this edition.",
+    "es": "No se pudo abrir esta edición."
+  },
+  "Não foi possível alterar o filme.": {
+    "en": "Could not change the film.",
+    "es": "No se pudo modificar la película."
+  },
+  "Não foi possível alterar o nível de acesso.": {
+    "en": "Could not change the access level.",
+    "es": "No se pudo cambiar el nivel de acceso."
+  },
+  "Não foi possível alterar o usuário.": {
+    "en": "Could not update the user.",
+    "es": "No se pudo modificar el usuario."
+  },
+  "Não foi possível atualizar o filme.": {
+    "en": "Could not update the film.",
+    "es": "No se pudo actualizar la película."
+  },
+  "Não foi possível cadastrar o filme.": {
+    "en": "Could not register the film.",
+    "es": "No se pudo registrar la película."
+  },
+  "Não foi possível carregar a lista.": {
+    "en": "Could not load the list.",
+    "es": "No se pudo cargar la lista."
+  },
+  "Não foi possível carregar as avaliações.": {
+    "en": "Could not load reviews.",
+    "es": "No se pudieron cargar las reseñas."
+  },
+  "Não foi possível carregar as edições.": {
+    "en": "Could not load editions.",
+    "es": "No se pudieron cargar las ediciones."
+  },
+  "Não foi possível carregar o VLibras. Verifique a conexão e tente novamente.": {
+    "en": "Could not load VLibras. Check your connection and try again.",
+    "es": "No se pudo cargar VLibras. Comprueba la conexión e inténtalo de nuevo."
+  },
+  "Não foi possível carregar os dados administrativos.": {
+    "en": "Could not load administrative data.",
+    "es": "No se pudieron cargar los datos administrativos."
+  },
+  "Não foi possível carregar os destaques.": {
+    "en": "Could not load highlights.",
+    "es": "No se pudieron cargar los destacados."
+  },
+  "Não foi possível carregar os filmes deste ano. Tente novamente.": {
+    "en": "Could not load films for this year. Try again.",
+    "es": "No se pudieron cargar las películas de este año. Inténtalo de nuevo."
+  },
+  "Não foi possível carregar os filmes.": {
+    "en": "Could not load films.",
+    "es": "No se pudieron cargar las películas."
+  },
+  "Não foi possível carregar os filmes. Altere o ano para tentar novamente.": {
+    "en": "Could not load films. Change the year to try again.",
+    "es": "No se pudieron cargar las películas. Cambia el año para intentarlo de nuevo."
+  },
+  "Não foi possível carregar seu histórico.": {
+    "en": "Could not load your history.",
+    "es": "No se pudo cargar tu historial."
+  },
+  "Não foi possível concluir a exclusão. Tente novamente.": {
+    "en": "Could not complete deletion. Try again.",
+    "es": "No se pudo completar la eliminación. Inténtalo de nuevo."
+  },
+  "Não foi possível concluir a operação.": {
+    "en": "Could not complete the operation.",
+    "es": "No se pudo completar la operación."
+  },
+  "Não foi possível concluir a operação. Tente novamente mais tarde.": {
+    "en": "The operation could not be completed. Try again later.",
+    "es": "No se pudo completar la operación. Inténtalo más tarde."
+  },
+  "Não foi possível concluir o cadastro.": {
+    "en": "Could not complete registration.",
+    "es": "No se pudo completar el registro."
+  },
+  "Não foi possível entrar agora.": {
+    "en": "Could not sign in right now.",
+    "es": "No se pudo iniciar sesión ahora."
+  },
+  "Não foi possível enviar o código. Solicite o reenvio em um minuto.": {
+    "en": "The code could not be sent. Request a new one in a minute.",
+    "es": "No se pudo enviar el código. Solicita otro en un minuto."
+  },
+  "Não foi possível excluir a avaliação.": {
+    "en": "Could not delete the review.",
+    "es": "No se pudo eliminar la reseña."
+  },
+  "Não foi possível excluir a edição.": {
+    "en": "Could not delete the edition.",
+    "es": "No se pudo eliminar la edición."
+  },
+  "Não foi possível excluir o filme.": {
+    "en": "Could not delete the film.",
+    "es": "No se pudo eliminar la película."
+  },
+  "Não foi possível moderar a avaliação.": {
+    "en": "Could not moderate the review.",
+    "es": "No se pudo moderar la reseña."
+  },
+  "Não foi possível publicar sua avaliação, pois ela contém termos inadequados. Revise seu texto e tente novamente.": {
+    "en": "Your review could not be published because it contains inappropriate terms. Revise your text and try again.",
+    "es": "No se pudo publicar tu reseña porque contiene términos inapropiados. Revisa el texto e inténtalo de nuevo."
+  },
+  "Não foi possível salvar a edição.": {
+    "en": "Could not save the edition.",
+    "es": "No se pudo guardar la edición."
+  },
+  "Não foi possível salvar o perfil.": {
+    "en": "Could not save the profile.",
+    "es": "No se pudo guardar el perfil."
+  },
+  "Não foi possível salvar sua avaliação.": {
+    "en": "Could not save your review.",
+    "es": "No se pudo guardar tu reseña."
+  },
+  "Não foi possível verificar o e-mail agora.": {
+    "en": "We could not verify your email right now.",
+    "es": "No se pudo verificar el correo en este momento."
+  },
+  "Não é permitido excluir contas administrativas.": {
+    "en": "Administrator accounts cannot be deleted.",
+    "es": "No se pueden eliminar cuentas administrativas."
+  },
+  "Nível de acesso atualizado.": {
+    "en": "Access level updated.",
+    "es": "Nivel de acceso actualizado."
+  },
+  "O VLibras demorou para iniciar. Verifique a conexão e reinicie o recurso.": {
+    "en": "VLibras took too long to start. Check your connection and restart it.",
+    "es": "VLibras tardó demasiado en iniciarse. Comprueba la conexión y reinícialo."
+  },
+  "O VLibras traduz textos em português. Selecione Português (Brasil) para utilizá-lo.": {
+    "en": "VLibras translates Portuguese text. Select Português (Brasil) to use it.",
+    "es": "VLibras traduce textos en portugués. Selecciona Português (Brasil) para usarlo."
+  },
+  "O arquivo enviado não corresponde a uma imagem JPG, PNG ou WebP.": {
+    "en": "The uploaded file is not a JPG, PNG or WebP image.",
+    "es": "El archivo enviado no corresponde a una imagen JPG, PNG o WebP."
+  },
+  "O cadastro está pendente, mas não foi possível enviar o e-mail agora. Tente reenviar em um minuto.": {
+    "en": "Your registration is pending, but we could not send the email now. Try again in one minute.",
+    "es": "El registro está pendiente, pero no se pudo enviar el correo. Intenta reenviarlo en un minuto."
+  },
+  "O código vale por 10 minutos. Não compartilhe este código. Se você não solicitou esta operação, ignore esta mensagem.": {
+    "en": "The code is valid for 10 minutes. Do not share it. If you did not request this action, ignore this message.",
+    "es": "El código es válido durante 10 minutos. No lo compartas. Si no solicitaste esta operación, ignora este mensaje."
+  },
+  "O código é válido por 10 minutos e permite até cinco tentativas.": {
+    "en": "The code is valid for 10 minutes and allows up to five attempts.",
+    "es": "El código es válido durante 10 minutos y permite hasta cinco intentos."
+  },
+  "O endereço informado não existe.": {
+    "en": "The specified address does not exist.",
+    "es": "La dirección indicada no existe."
+  },
+  "O envio de e-mails está indisponível. Tente novamente mais tarde.": {
+    "en": "Email delivery is unavailable. Try again later.",
+    "es": "El envío de correos no está disponible. Intenta más tarde."
+  },
+  "O filme não existe ou está desativado.": {
+    "en": "The film does not exist or is disabled.",
+    "es": "La película no existe o está desactivada."
+  },
+  "O link é válido por 24 horas. Se você não solicitou este cadastro, ignore esta mensagem.": {
+    "en": "The link is valid for 24 hours. If you did not request this registration, ignore this message.",
+    "es": "El enlace es válido durante 24 horas. Si no solicitaste este registro, ignora este mensaje."
+  },
+  "O perfil contém termos inadequados. Revise o texto.": {
+    "en": "The profile contains inappropriate terms. Please revise the text.",
+    "es": "El perfil contiene términos inapropiados. Revisa el texto."
+  },
+  "O pódio será completado quando mais filmes receberem avaliações.": {
+    "en": "The podium will be completed when more films receive reviews.",
+    "es": "El podio se completará cuando más películas reciban reseñas."
+  },
+  "O ranking começa com a primeira avaliação": {
+    "en": "The ranking starts with the first review",
+    "es": "La clasificación empieza con la primera reseña"
+  },
+  "O registro não existe.": {
+    "en": "The record does not exist.",
+    "es": "El registro no existe."
+  },
+  "Ocorreu um erro inesperado.": {
+    "en": "An unexpected error occurred.",
+    "es": "Ocurrió un error inesperado."
+  },
+  "Oculta": {
+    "en": "Hidden",
+    "es": "Oculta"
+  },
+  "Ocultada pela moderação": {
+    "en": "Hidden by moderation",
+    "es": "Ocultada por moderación"
+  },
+  "Ocultar": {
+    "en": "Hide",
+    "es": "Ocultar"
+  },
+  "Ocultar senha": {
+    "en": "Hide password",
+    "es": "Ocultar contraseña"
+  },
+  "Os favoritos do público e os curtas premiados na gincana.": {
+    "en": "Audience favorites and award-winning competition shorts.",
+    "es": "Los favoritos del público y los cortometrajes premiados en la competición."
+  },
+  "Os três filmes da edição devem ser diferentes.": {
+    "en": "The three films in the edition must be different.",
+    "es": "Las tres películas de la edición deben ser distintas."
+  },
+  "Os vencedores serão exibidos após o cadastro pela administração.": {
+    "en": "Winners will be shown after registration by the administrators.",
+    "es": "Los ganadores se mostrarán tras el registro por la administración."
+  },
+  "Paginação": {
+    "en": "Pagination",
+    "es": "Paginación"
+  },
+  "Painel": {
+    "en": "Dashboard",
+    "es": "Panel"
+  },
+  "Painel administrativo": {
+    "en": "Admin dashboard",
+    "es": "Panel administrativo"
+  },
+  "Para concluir seu cadastro no IFCine, abra o link abaixo e confirme sua senha.": {
+    "en": "To complete your IFCine registration, open the link below and confirm your password.",
+    "es": "Para completar tu registro en IFCine, abre el enlace y confirma tu contraseña."
+  },
+  "Perfil": {
+    "en": "Profile",
+    "es": "Perfil"
+  },
+  "Perfil atualizado com sucesso!": {
+    "en": "Profile updated successfully!",
+    "es": "¡Perfil actualizado correctamente!"
+  },
+  "Perfil indisponível": {
+    "en": "Profile unavailable",
+    "es": "Perfil no disponible"
+  },
+  "Perfil institucional, sem personalização.": {
+    "en": "Institutional profile, without customization.",
+    "es": "Perfil institucional, sin personalización."
+  },
+  "Perfil privado": {
+    "en": "Private profile",
+    "es": "Perfil privado"
+  },
+  "Perfil público": {
+    "en": "Public profile",
+    "es": "Perfil público"
+  },
+  "Personalização": {
+    "en": "Personalization",
+    "es": "Personalización"
+  },
+  "Pesquisar pelo título": {
+    "en": "Search by title",
+    "es": "Buscar por título"
+  },
+  "Privacidade": {
+    "en": "Privacy",
+    "es": "Privacidad"
+  },
+  "Prévia da capa": {
+    "en": "Cover preview",
+    "es": "Vista previa de la portada"
+  },
+  "Próxima": {
+    "en": "Next",
+    "es": "Siguiente"
+  },
+  "Publicada": {
+    "en": "Published",
+    "es": "Publicada"
+  },
+  "Publicar": {
+    "en": "Publish",
+    "es": "Publicar"
+  },
+  "Publique, oculte ou exclua.": {
+    "en": "Publish, hide or delete.",
+    "es": "Publica, oculta o elimina."
+  },
+  "Página não encontrada": {
+    "en": "Page not found",
+    "es": "Página no encontrada"
+  },
+  "Pódio dos filmes mais bem avaliados": {
+    "en": "Top-rated films podium",
+    "es": "Podio de las películas mejor valoradas"
+  },
+  "Pódio dos ganhadores da gincana": {
+    "en": "Competition winners podium",
+    "es": "Podio de los ganadores de la competición"
+  },
+  "Quero assistir": {
+    "en": "Watchlist",
+    "es": "Quiero ver"
+  },
+  "Ranking pela média das estrelas. Em caso de empate, vence quem tem mais avaliações; persistindo, vale a ordem alfabética.": {
+    "en": "Ranking by average star rating. Ties are broken by review count, then alphabetical order.",
+    "es": "Clasificación por promedio de estrellas. Los empates se resuelven por cantidad de reseñas y luego por orden alfabético."
+  },
+  "Recuperar senha": {
+    "en": "Recover password",
+    "es": "Recuperar contraseña"
+  },
+  "Recuperação de senha - IFCine": {
+    "en": "Password recovery - IFCine",
+    "es": "Recuperación de contraseña - IFCine"
+  },
+  "Redefinir senha": {
+    "en": "Reset password",
+    "es": "Restablecer contraseña"
+  },
+  "Reenviar código": {
+    "en": "Resend code",
+    "es": "Reenviar código"
+  },
+  "Reenviar código de confirmação": {
+    "en": "Resend verification code",
+    "es": "Reenviar código de confirmación"
+  },
+  "Reenviar e-mail de confirmação": {
+    "en": "Resend confirmation email",
+    "es": "Reenviar correo de confirmación"
+  },
+  "Reiniciar VLibras": {
+    "en": "Restart VLibras",
+    "es": "Reiniciar VLibras"
+  },
+  "Remover": {
+    "en": "Remove",
+    "es": "Eliminar"
+  },
+  "Remover da lista": {
+    "en": "Remove from watchlist",
+    "es": "Eliminar de la lista"
+  },
+  "Remover imagem atual": {
+    "en": "Remove current image",
+    "es": "Eliminar imagen actual"
+  },
+  "Repita a senha": {
+    "en": "Repeat password",
+    "es": "Repite la contraseña"
+  },
+  "Restaurar tema padrão": {
+    "en": "Restore default theme",
+    "es": "Restaurar tema predeterminado"
+  },
+  "Romance": {
+    "en": "Romance",
+    "es": "Romance"
+  },
+  "Sair": {
+    "en": "Sign out",
+    "es": "Cerrar sesión"
+  },
+  "Salvar alterações": {
+    "en": "Save changes",
+    "es": "Guardar cambios"
+  },
+  "Salvar avaliação": {
+    "en": "Save review",
+    "es": "Guardar reseña"
+  },
+  "Salvar edição": {
+    "en": "Save edition",
+    "es": "Guardar edición"
+  },
+  "Salvar filme": {
+    "en": "Save film",
+    "es": "Guardar película"
+  },
+  "Salvar nova senha": {
+    "en": "Save new password",
+    "es": "Guardar nueva contraseña"
+  },
+  "Salve filmes do catálogo para assistir depois.": {
+    "en": "Save films from the catalog to watch later.",
+    "es": "Guarda películas del catálogo para verlas después."
+  },
+  "Se o endereço estiver cadastrado e apto, enviaremos um código. Confira sua caixa de entrada e o spam.": {
+    "en": "If the address is registered and eligible, we will send a code. Check your inbox and spam folder.",
+    "es": "Si la dirección está registrada y es elegible, enviaremos un código. Revisa tu bandeja de entrada y el correo no deseado."
+  },
+  "Se os dados estiverem corretos e o cadastro estiver pendente, um novo link será enviado. Aguarde pelo menos um minuto entre tentativas.": {
+    "en": "If the details are correct and your registration is pending, a new link will be sent. Wait at least one minute between attempts.",
+    "es": "Si los datos son correctos y el registro está pendiente, se enviará un nuevo enlace. Espera al menos un minuto entre intentos."
+  },
+  "Se você não realizou esta alteração, entre em contato com a administração do IFCine.": {
+    "en": "If you did not make this change, contact the IFCine administration.",
+    "es": "Si no realizaste este cambio, contacta con la administración de IFCine."
+  },
+  "Segundos": {
+    "en": "Seconds",
+    "es": "Segundos"
+  },
+  "Seja a primeira pessoa a avaliar.": {
+    "en": "Be the first to review.",
+    "es": "Sé la primera persona en reseñar."
+  },
+  "Selecione filmes disponíveis no catálogo.": {
+    "en": "Select films available in the catalog.",
+    "es": "Selecciona películas disponibles en el catálogo."
+  },
+  "Selecione os três curtas premiados. O pódio será publicado em Destaques.": {
+    "en": "Select the three award-winning shorts. The podium will appear in Highlights.",
+    "es": "Selecciona los tres cortometrajes premiados. El podio se publicará en Destacados."
+  },
+  "Selecione outra edição para ver os ganhadores.": {
+    "en": "Select another edition to see the winners.",
+    "es": "Selecciona otra edición para ver los ganadores."
+  },
+  "Selecione três filmes cadastrados no ano {ano}. Filmes de outro ano não podem participar deste pódio.": {
+    "en": "Select three films registered in {ano}. Films from another year cannot appear on this podium.",
+    "es": "Selecciona tres películas registradas en {ano}. Las películas de otro año no pueden participar en este podio."
+  },
+  "Selecione três filmes diferentes do mesmo ano da edição. Filmes desativados aparecem como indisponíveis no pódio público.": {
+    "en": "Select three different films from the edition year. Disabled films appear as unavailable on the public podium.",
+    "es": "Selecciona tres películas distintas del año de la edición. Las desactivadas aparecen como no disponibles en el podio público."
+  },
+  "Selecione três filmes diferentes para o pódio.": {
+    "en": "Select three different films for the podium.",
+    "es": "Selecciona tres películas distintas para el podio."
+  },
+  "Selecione um ano válido para a gincana.": {
+    "en": "Select a valid competition year.",
+    "es": "Selecciona un año válido para la competición."
+  },
+  "Selecione um ano válido para filtrar os filmes.": {
+    "en": "Select a valid year to filter films.",
+    "es": "Selecciona un año válido para filtrar las películas."
+  },
+  "Selecione um filme": {
+    "en": "Select a film",
+    "es": "Selecciona una película"
+  },
+  "Selecione um filme válido para cada uma das três posições.": {
+    "en": "Select a valid film for each of the three places.",
+    "es": "Selecciona una película válida para cada uno de los tres puestos."
+  },
+  "Selecione um gênero": {
+    "en": "Select a genre",
+    "es": "Selecciona un género"
+  },
+  "Selecione um gênero válido.": {
+    "en": "Select a valid genre.",
+    "es": "Selecciona un género válido."
+  },
+  "Sem avaliações": {
+    "en": "No reviews",
+    "es": "Sin reseñas"
+  },
+  "Senha": {
+    "en": "Password",
+    "es": "Contraseña"
+  },
+  "Senha alterada - IFCine": {
+    "en": "Password changed - IFCine",
+    "es": "Contraseña cambiada - IFCine"
+  },
+  "Senha alterada com sucesso!": {
+    "en": "Password changed successfully!",
+    "es": "¡Contraseña cambiada correctamente!"
+  },
+  "Senha atual": {
+    "en": "Current password",
+    "es": "Contraseña actual"
+  },
+  "Senha atual incorreta.": {
+    "en": "Incorrect current password.",
+    "es": "Contraseña actual incorrecta."
+  },
+  "Senha incorreta. Digite a senha utilizada no cadastro.": {
+    "en": "Incorrect password. Enter the password used during registration.",
+    "es": "Contraseña incorrecta. Introduce la contraseña utilizada en el registro."
+  },
+  "Sessão expirada": {
+    "en": "Session expired",
+    "es": "Sesión caducada"
+  },
+  "Sinopse *": {
+    "en": "Synopsis *",
+    "es": "Sinopsis *"
+  },
+  "Status": {
+    "en": "Status",
+    "es": "Estado"
+  },
+  "Sua atividade": {
+    "en": "Your activity",
+    "es": "Tu actividad"
+  },
+  "Sua avaliação foi atualizada. Continua sendo uma única avaliação para este filme.": {
+    "en": "Your review was updated. It remains a single review for this film.",
+    "es": "Se actualizó tu reseña. Sigue siendo una única reseña para esta película."
+  },
+  "Sua avaliação foi salva.": {
+    "en": "Your review was saved.",
+    "es": "Se guardó tu reseña."
+  },
+  "Sua lista está cheia (200 filmes).": {
+    "en": "Your watchlist is full (200 films).",
+    "es": "Tu lista está llena (200 películas)."
+  },
+  "Sua nota": {
+    "en": "Your rating",
+    "es": "Tu puntuación"
+  },
+  "Sua nota:": {
+    "en": "Your rating:",
+    "es": "Tu puntuación:"
+  },
+  "Sua senha do IFCine foi alterada com sucesso.": {
+    "en": "Your IFCine password was changed successfully.",
+    "es": "Tu contraseña de IFCine se cambió correctamente."
+  },
+  "Sua sessão expirou. Entre novamente na administração.": {
+    "en": "Your session expired. Sign in to the admin area again.",
+    "es": "Tu sesión expiró. Vuelve a iniciar sesión en la administración."
+  },
+  "Suspense": {
+    "en": "Thriller",
+    "es": "Suspenso"
+  },
+  "Tamanho da fonte": {
+    "en": "Font size",
+    "es": "Tamaño de letra"
+  },
+  "Tema claro": {
+    "en": "Light theme",
+    "es": "Tema claro"
+  },
+  "Tema escuro": {
+    "en": "Dark theme",
+    "es": "Tema oscuro"
+  },
+  "Tente outro título, gênero ou ano.": {
+    "en": "Try another title, genre or year.",
+    "es": "Prueba con otro título, género o año."
+  },
+  "Terror": {
+    "en": "Horror",
+    "es": "Terror"
+  },
+  "Tipo": {
+    "en": "Role",
+    "es": "Rol"
+  },
+  "Todos os anos": {
+    "en": "All years",
+    "es": "Todos los años"
+  },
+  "Todos os gêneros": {
+    "en": "All genres",
+    "es": "Todos los géneros"
+  },
+  "Toque na metade esquerda para meia estrela e na direita para uma inteira. Pelo teclado, use as setas.": {
+    "en": "Tap the left half for half a star and the right half for a full star. Use arrow keys on the keyboard.",
+    "es": "Toca la mitad izquierda para media estrella y la derecha para una completa. Con el teclado, usa las flechas."
+  },
+  "Tradução em Libras": {
+    "en": "Brazilian Sign Language (Libras)",
+    "es": "Traducción a Libras"
+  },
+  "Título *": {
+    "en": "Title *",
+    "es": "Título *"
+  },
+  "Título do filme": {
+    "en": "Film title",
+    "es": "Título de la película"
+  },
+  "Usar outro e-mail": {
+    "en": "Use another email",
+    "es": "Usar otro correo electrónico"
+  },
+  "Use o ícone flutuante para selecionar textos em português e acompanhar o avatar.": {
+    "en": "Use the floating icon to select Portuguese text and follow the avatar.",
+    "es": "Usa el icono flotante para seleccionar textos en portugués y seguir al avatar."
+  },
+  "Use seus dados para avaliar os filmes do catálogo.": {
+    "en": "Use your account details to review films in the catalog.",
+    "es": "Usa tus datos para reseñar las películas del catálogo."
+  },
+  "Use uma conta com permissão de administrador.": {
+    "en": "Use an account with administrator permissions.",
+    "es": "Usa una cuenta con permisos de administrador."
+  },
+  "Usuário": {
+    "en": "User",
+    "es": "Usuario"
+  },
+  "Usuário excluído com sucesso.": {
+    "en": "User deleted successfully.",
+    "es": "Usuario eliminado correctamente."
+  },
+  "Usuários": {
+    "en": "Users",
+    "es": "Usuarios"
+  },
+  "VLibras disponível. Feche as configurações e abra o ícone flutuante. O avatar pode levar alguns instantes para carregar.": {
+    "en": "VLibras is available. Close settings and open the floating icon. The avatar may take a moment to load.",
+    "es": "VLibras disponible. Cierra la configuración y abre el icono flotante. El avatar puede tardar unos instantes en cargar."
+  },
+  "Ver catálogo": {
+    "en": "View catalog",
+    "es": "Ver catálogo"
+  },
+  "Ver pódio": {
+    "en": "View podium",
+    "es": "Ver podio"
+  },
+  "Ver pódios": {
+    "en": "View podiums",
+    "es": "Ver podios"
+  },
+  "Verificar código": {
+    "en": "Verify code",
+    "es": "Verificar código"
+  },
+  "Verificar código de recuperação": {
+    "en": "Verify recovery code",
+    "es": "Verificar código de recuperación"
+  },
+  "Verificar e-mail": {
+    "en": "Verify email",
+    "es": "Verificar correo electrónico"
+  },
+  "Visualize os comentários e oculte conteúdos quando necessário.": {
+    "en": "View comments and hide content when necessary.",
+    "es": "Consulta los comentarios y oculta contenido cuando sea necesario."
+  },
+  "Visão geral": {
+    "en": "Overview",
+    "es": "Vista general"
+  },
+  "Você já avaliou este filme com": {
+    "en": "You have already rated this film with",
+    "es": "Ya has puntuado esta película con"
+  },
+  "Você não pode alterar o próprio nível de acesso.": {
+    "en": "You cannot change your own access level.",
+    "es": "No puedes cambiar tu propio nivel de acceso."
+  },
+  "Você não tem permissão para acessar essa área.": {
+    "en": "You do not have permission to access this area.",
+    "es": "No tienes permiso para acceder a esta área."
+  },
+  "Você receberá um código de seis dígitos para confirmar seu e-mail.": {
+    "en": "You will receive a six-digit code to verify your email.",
+    "es": "Recibirás un código de seis dígitos para verificar tu correo."
+  },
+  "Você receberá um link para confirmar seu e-mail.": {
+    "en": "You will receive a link to confirm your email.",
+    "es": "Recibirás un enlace para confirmar tu correo."
+  },
+  "Voltar ao catálogo": {
+    "en": "Back to catalog",
+    "es": "Volver al catálogo"
+  },
+  "Voltar ao login": {
+    "en": "Back to sign in",
+    "es": "Volver al inicio de sesión"
+  },
+  "Voltar ao login do usuário": {
+    "en": "Back to user sign-in",
+    "es": "Volver al inicio de sesión de usuario"
+  },
+  "Voltar ao perfil": {
+    "en": "Back to profile",
+    "es": "Volver al perfil"
+  },
+  "acervo de curtas metragens academicos": {
+    "en": "collection of academic short films",
+    "es": "colección de cortometrajes académicos"
+  },
+  "admin": {
+    "en": "Administrator",
+    "es": "Administrador"
+  },
+  "avaliação": {
+    "en": "review",
+    "es": "reseña"
+  },
+  "avaliações": {
+    "en": "reviews",
+    "es": "reseñas"
+  },
+  "avaliou": {
+    "en": "reviewed",
+    "es": "reseñó"
+  },
+  "catálogo de filmes do ifsul bagé": {
+    "en": "IFSul Bagé film catalog",
+    "es": "catálogo de películas de IFSul Bagé"
+  },
+  "estrela": {
+    "en": "star",
+    "es": "estrella"
+  },
+  "estrelas": {
+    "en": "stars",
+    "es": "estrellas"
+  },
+  "publicada": {
+    "en": "published",
+    "es": "publicada"
+  },
+  "publicadas": {
+    "en": "published",
+    "es": "publicadas"
+  },
+  "registro": {
+    "en": "record",
+    "es": "registro"
+  },
+  "registros": {
+    "en": "records",
+    "es": "registros"
+  },
+  "user": {
+    "en": "User",
+    "es": "Usuario"
+  },
+  "usuario": {
+    "en": "User",
+    "es": "Usuario"
+  },
+  "{n} de 5 estrelas": {
+    "en": "{n} out of 5 stars",
+    "es": "{n} de 5 estrellas"
+  },
+  "{n}º": {
+    "en": "#{n}",
+    "es": "{n}.º"
+  },
+  "{n}º lugar": {
+    "en": "Place {n}",
+    "es": "{n}.º lugar"
+  },
+  "Área administrativa": {
+    "en": "Administration area",
+    "es": "Área administrativa"
+  },
+  "Área protegida": {
+    "en": "Protected area",
+    "es": "Área protegida"
+  },
+  "— desativado": {
+    "en": "— disabled",
+    "es": "— desactivado"
+  },
+  "Amigos": {
+    "en": "Friends",
+    "es": "Amigos"
+  },
+  "Adicionar amigo": {
+    "en": "Add friend",
+    "es": "Añadir amigo"
+  },
+  "Solicitação enviada": {
+    "en": "Request sent",
+    "es": "Solicitud enviada"
+  },
+  "Cancelar solicitação": {
+    "en": "Cancel request",
+    "es": "Cancelar solicitud"
+  },
+  "Aceitar": {
+    "en": "Accept",
+    "es": "Aceptar"
+  },
+  "Recusar": {
+    "en": "Decline",
+    "es": "Rechazar"
+  },
+  "Desfazer amizade": {
+    "en": "Remove friend",
+    "es": "Eliminar amistad"
+  },
+  "Solicitações de amizade": {
+    "en": "Friend requests",
+    "es": "Solicitudes de amistad"
+  },
+  "Recebidas": {
+    "en": "Received",
+    "es": "Recibidas"
+  },
+  "Enviadas": {
+    "en": "Sent",
+    "es": "Enviadas"
+  },
+  "Nenhuma solicitação pendente.": {
+    "en": "No pending requests.",
+    "es": "No hay solicitudes pendientes."
+  },
+  "Notificações": {
+    "en": "Notifications",
+    "es": "Notificaciones"
+  },
+  "Marcar todas como lidas": {
+    "en": "Mark all as read",
+    "es": "Marcar todas como leídas"
+  },
+  "Não lida": {
+    "en": "Unread",
+    "es": "No leída"
+  },
+  "Enviou uma solicitação de amizade.": {
+    "en": "Sent you a friend request.",
+    "es": "Te envió una solicitud de amistad."
+  },
+  "Aceitou sua solicitação de amizade.": {
+    "en": "Accepted your friend request.",
+    "es": "Aceptó tu solicitud de amistad."
+  },
+  "Curtiu sua review.": {
+    "en": "Liked your review.",
+    "es": "Le gustó tu reseña."
+  },
+  "Ver review": {
+    "en": "View review",
+    "es": "Ver reseña"
+  },
+  "Nenhuma notificação por enquanto.": {
+    "en": "No notifications yet.",
+    "es": "Aún no hay notificaciones."
+  },
+  "Curtir": {
+    "en": "Like",
+    "es": "Me gusta"
+  },
+  "Descurtir": {
+    "en": "Unlike",
+    "es": "Quitar me gusta"
+  },
+  "Curtidas": {
+    "en": "Likes",
+    "es": "Me gusta"
+  },
+  "Ordenar reviews": {
+    "en": "Sort reviews",
+    "es": "Ordenar reseñas"
+  },
+  "Mais recentes": {
+    "en": "Most recent",
+    "es": "Más recientes"
+  },
+  "Mais curtidas": {
+    "en": "Most liked",
+    "es": "Más populares"
+  },
+  "Atividades dos amigos": {
+    "en": "Friends’ activity",
+    "es": "Actividad de amigos"
+  },
+  "Encontrar amigos": {
+    "en": "Find friends",
+    "es": "Encontrar amigos"
+  },
+  "Encontre outros cinéfilos e envie solicitações de amizade para começar.": {
+    "en": "Find other film fans and send friend requests to get started.",
+    "es": "Encuentra otros cinéfilos y envía solicitudes de amistad para comenzar."
+  },
+  "Avaliou o filme": {
+    "en": "Reviewed the film",
+    "es": "Reseñó la película"
+  },
+  "Marcou como assistido": {
+    "en": "Marked as watched",
+    "es": "Marcó como vista"
+  },
+  "Marcar como assistido": {
+    "en": "Mark as watched",
+    "es": "Marcar como vista"
+  },
+  "Assistido — desmarcar": {
+    "en": "Watched — undo",
+    "es": "Vista — desmarcar"
+  },
+  "Filmes assistidos": {
+    "en": "Watched films",
+    "es": "Películas vistas"
+  },
+  "Nenhum filme marcado como assistido.": {
+    "en": "No films marked as watched.",
+    "es": "No hay películas marcadas como vistas."
+  },
+  "Início": {
+    "en": "Home",
+    "es": "Inicio"
+  },
+  "Nenhuma atividade recente dos seus amigos.": {
+    "en": "No recent activity from your friends.",
+    "es": "No hay actividad reciente de tus amigos."
+  },
+  "Esta lista mostra apenas perfis que você tem permissão para visualizar.": {
+    "en": "This list only shows profiles you are allowed to view.",
+    "es": "Esta lista solo muestra los perfiles que tienes permiso para ver."
+  },
+  "As avaliações são destinadas aos usuários comuns.": {
+    "en": "Reviews are reserved for regular users.",
+    "es": "Las reseñas están reservadas a los usuarios comunes."
+  },
+  "O perfil público mostra nome, fotos, biografia, favoritos e avaliações publicadas. Seu e-mail e sua lista para assistir permanecem privados.": {
+    "en": "A public profile shows your name, photos, biography, favorites and published reviews. Your email and watchlist remain private.",
+    "es": "El perfil público muestra tu nombre, fotos, biografía, favoritos y reseñas publicadas. Tu correo y tu lista para ver siguen siendo privados."
+  },
+  "Perfis públicos aparecem na Comunidade. Perfis privados podem enviar solicitações; somente amigos aceitos podem visualizar seu perfil, fotos, reviews e atividades. As notas continuam compondo a média geral dos filmes sem identificar o autor.": {
+    "en": "Public profiles appear in the Community. Private profiles can send requests; only accepted friends can view your profile, photos, reviews and activity. Ratings still count toward the overall film average without identifying the author.",
+    "es": "Los perfiles públicos aparecen en la Comunidad. Los perfiles privados pueden enviar solicitudes; solo los amigos aceptados pueden ver tu perfil, fotos, reseñas y actividad. Las notas siguen formando parte de la media general de las películas sin identificar al autor."
+  }
+}

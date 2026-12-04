@@ -1,0 +1,23 @@
+<%- include('../cabecalho.ejs', { tituloPagina: 'Usuários' }) %>
+
+<div class="mb-4"><span class="eyebrow"><%= t("Comunidade") %></span><h1 class="h2 mb-0"><%= t("Gerenciar usuários") %></h1><p class="text-secondary"><%= t("Gerencie contas, permissões e exclusões.") %></p></div>
+<form action="/adm/usuario/lst" method="get" class="busca-admin mb-4"><div class="input-group"><span class="input-group-text"><i class="bi bi-search"></i></span><input type="search" name="filtro" value="<%= filtro %>" class="form-control" placeholder="<%= t("Buscar por nome ou e-mail") %>"><button class="btn btn-ifcine" type="submit"><%= t("Buscar") %></button></div></form>
+
+<div class="table-responsive painel-form p-0">
+    <table class="table table-dark table-hover align-middle mb-0">
+        <thead><tr><th><%= t("Usuário") %></th><th><%= t("Tipo") %></th><th><%= t("Status") %></th><th><%= t("Cadastro") %></th><th class="text-end"><%= t("Ações") %></th></tr></thead>
+        <tbody>
+            <% for (const item of usuarios) { %>
+                <tr>
+                    <td><strong><%= item.nome %></strong><small class="d-block text-secondary"><%= item.email %></small></td>
+                    <td><span class="badge <%= item.tipo === 'admin' ? 'text-bg-warning' : 'text-bg-info' %>"><%= t(item.tipo) %></span></td>
+                    <td><span class="badge <%= item.ativo ? 'text-bg-success' : 'text-bg-secondary' %>"><%= item.excluindo ? t('Exclusão pendente') : item.ativo ? t('Ativo') : t('Inativo') %></span></td>
+                    <td><%= new Date(item.dataCadastro).toLocaleDateString(idioma) %></td>
+                    <td><div class="d-flex flex-wrap justify-content-end gap-2"><form action="/adm/usuario/tipo/<%= item.id %>" method="post"><input type="hidden" name="csrfPerfil" value="<%= typeof csrfPerfil !== 'undefined' ? csrfPerfil : '' %>"><button class="btn btn-outline-light btn-sm" type="submit" <%= item.id === usuarioLogado.id || item.excluindo ? 'disabled' : '' %>><%= t("Alterar tipo") %></button></form><% if (item.tipo === 'usuario' && item.id !== usuarioLogado.id) { %><form action="/adm/usuario/del/<%= item.id %>" method="post" onsubmit="return confirm(this.dataset.confirmar)" data-confirmar="<%= t('Excluir esta conta e todas as suas avaliações e vínculos? Esta ação não pode ser desfeita.') %>"><input type="hidden" name="csrfPerfil" value="<%= typeof csrfPerfil !== 'undefined' ? csrfPerfil : '' %>"><button class="btn btn-outline-danger btn-sm" type="submit"><i class="bi bi-trash" aria-hidden="true"></i> <%= t('Excluir') %></button></form><% } %></div></td>
+                </tr>
+            <% } %>
+        </tbody>
+    </table>
+</div>
+
+<%- include('../rodape.ejs') %>

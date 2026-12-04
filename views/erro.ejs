@@ -1,0 +1,10 @@
+<%- include('catalogo/cabecalho.ejs', { tituloPagina: titulo }) %>
+<section class="container py-5">
+    <div class="estado-vazio pagina-erro">
+        <i class="bi bi-exclamation-triangle"></i>
+        <h1 class="h2"><%= t(titulo) %></h1>
+        <p><%= traduzirMensagem(texto) %></p>
+        <a class="btn btn-ifcine" href="/"><%= t("Voltar ao catálogo") %></a>
+    </div>
+</section>
+<%- include('catalogo/rodape.ejs') %>

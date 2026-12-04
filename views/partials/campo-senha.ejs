@@ -1,0 +1,4 @@
+<div class="campo-senha">
+    <input id="<%= id %>" name="<%= id %>" type="password" class="form-control" autocomplete="<%= autocomplete %>" <%= autocomplete === 'new-password' ? 'minlength=6 maxlength=72' : '' %> required>
+    <button type="button" class="alternar-senha" aria-label="<%= t('Mostrar senha') %>" aria-pressed="false" data-mostrar="<%= t('Mostrar senha') %>" data-ocultar="<%= t('Ocultar senha') %>"><i class="bi bi-eye" aria-hidden="true"></i></button>
+</div>

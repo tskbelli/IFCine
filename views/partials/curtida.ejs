@@ -1,0 +1,9 @@
+<% const idReview = review._id || review.id; const idAutor = review.usuario?._id || review.usuario?.id || review.usuario; const pode = usuarioLogado?.tipo === 'usuario' && String(usuarioLogado.id) !== String(idAutor) && review.ativo && idReview; %>
+<div class="review-curtidas mt-2">
+<% if (pode) { %>
+<form action="/reviews/<%= idReview %>/curtida" method="post" data-curtida-form data-curtir="<%= t('Curtir') %>" data-descurtir="<%= t('Descurtir') %>" data-erro="<%= t('Não foi possível concluir a operação.') %>">
+<input type="hidden" name="csrfPerfil" value="<%= csrfPerfil %>"><input type="hidden" name="origem" value="<%= origem %>"><input type="hidden" name="acao" value="<%= review.curtidaMinha ? 'descurtir' : 'curtir' %>">
+<button type="submit" class="curtida-botao" aria-pressed="<%= Boolean(review.curtidaMinha) %>" aria-label="<%= t(review.curtidaMinha ? 'Descurtir' : 'Curtir') %>"><i class="bi <%= review.curtidaMinha ? 'bi-heart-fill' : 'bi-heart' %>" aria-hidden="true"></i> <span data-total-curtidas><%= review.totalCurtidas || 0 %></span> <span class="small"><%= t('Curtidas') %></span></button><span class="small text-danger" data-erro-curtida role="status"></span>
+</form>
+<% } else { %><span class="text-secondary small"><i class="bi bi-heart" aria-hidden="true"></i> <%= review.totalCurtidas || 0 %> <%= t('Curtidas') %></span><% } %>
+</div>

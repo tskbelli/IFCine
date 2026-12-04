@@ -1,0 +1,35 @@
+<%- include('../catalogo/cabecalho.ejs', { tituloPagina: administrativo ? 'Login administrativo' : 'Entrar' }) %>
+
+<section class="auth-section">
+    <div class="container py-5">
+        <div class="auth-card mx-auto">
+            <div class="auth-icon"><i class="bi <%= administrativo ? 'bi-shield-lock' : 'bi-person' %>"></i></div>
+            <span class="eyebrow"><%= administrativo ? t('Área protegida') : t('Bem-vindo de volta') %></span>
+            <h1 class="h2 mt-2"><%= administrativo ? t('Login administrativo') : t('Entre no IFCine') %></h1>
+            <p class="text-secondary"><%= administrativo ? t('Use uma conta com permissão de administrador.') : t('Entre para avaliar filmes e acessar seu histórico.') %></p>
+
+            <form action="<%= administrativo ? '/adm/login' : '/login' %>" method="post">
+                <%- include('../partials/csrf-auth.ejs') %>
+                <div class="mb-3">
+                    <label for="email" class="form-label"><%= t("E-mail") %></label>
+                    <input id="email" type="email" name="email" value="<%= dados.email || '' %>" class="form-control" autocomplete="email" required>
+                </div>
+                <div class="mb-4">
+                    <label for="senha" class="form-label"><%= t("Senha") %></label>
+                    <%- include('../partials/campo-senha.ejs', { id: 'senha', autocomplete: 'current-password' }) %>
+                </div>
+                <button class="btn btn-ifcine w-100" type="submit" data-carregando="<%= t('Aguarde...') %>"><%= t("Entrar") %></button>
+            </form>
+
+            <p class="text-center mt-3 mb-0"><a class="link-verde" href="/recuperar-senha"><%= t('Esqueci minha senha') %></a></p>
+            <% if (!administrativo) { %>
+                <p class="text-center mt-3 mb-0"><a class="link-verde" href="/reenviar-email"><%= t("Reenviar código de confirmação") %></a></p>
+                <p class="text-center text-secondary mt-4 mb-0"><%= t("Ainda não tem conta?") %> <a class="link-verde" href="/cadastro"><%= t("Cadastre-se") %></a></p>
+            <% } else { %>
+                <p class="text-center mt-4 mb-0"><a class="link-verde" href="/login"><%= t("Voltar ao login do usuário") %></a></p>
+            <% } %>
+        </div>
+    </div>
+</section>
+
+<%- include('../catalogo/rodape.ejs') %>

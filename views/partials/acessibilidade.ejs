@@ -1,0 +1,50 @@
+<div class="preferencias-visuais" data-preferencias hidden>
+    <button id="abrir-configuracoes" class="btn btn-sm controle-tema" type="button" aria-haspopup="dialog" aria-controls="configuracoes" aria-label="<%= t('Configurações') %>">
+        <i class="bi bi-gear" aria-hidden="true"></i> <span><%= t('Configurações') %></span>
+    </button>
+    <dialog id="configuracoes" class="configuracoes-dialog" aria-labelledby="titulo-configuracoes">
+        <div class="configuracoes-topo">
+            <h2 id="titulo-configuracoes" class="h4 mb-0"><i class="bi bi-gear" aria-hidden="true"></i> <%= t('Configurações') %></h2>
+            <button id="fechar-configuracoes" type="button" class="btn btn-outline-light" aria-label="<%= t('Fechar') %>"><i class="bi bi-x-lg" aria-hidden="true"></i><span aria-hidden="true"> ×</span></button>
+        </div>
+        <section class="configuracoes-secao" aria-labelledby="titulo-acessibilidade">
+            <h3 id="titulo-acessibilidade" class="h6"><i class="bi bi-universal-access" aria-hidden="true"></i> <%= t('Acessibilidade') %></h3>
+            <div class="configuracoes-linha">
+                <label for="ativar-libras"><i class="bi bi-hand-index-thumb" aria-hidden="true"></i> <%= t('Tradução em Libras') %></label>
+                <button id="ativar-libras" class="btn btn-outline-light" type="button" aria-pressed="false" aria-describedby="ajuda-libras estado-libras"><%= t('Ativar Libras') %></button>
+            </div>
+            <p id="ajuda-libras" class="small text-secondary mb-1"><%= t('Use o ícone flutuante para selecionar textos em português e acompanhar o avatar.') %></p>
+            <p id="estado-libras" class="small text-secondary mb-2" role="status" aria-live="polite"></p>
+            <button id="reiniciar-libras" class="btn btn-outline-light mb-3" type="button" hidden><%= t('Reiniciar VLibras') %></button>
+            <% if (idioma === 'pt-BR') { %>
+                <p class="small mb-3"><a class="link-verde" href="/diagnostico-libras.html" target="_blank" rel="noopener noreferrer">Testar VLibras separadamente</a></p>
+            <% } %>
+            <fieldset>
+                <legend class="fs-6"><%= t('Tamanho da fonte') %></legend>
+                <div class="configuracoes-opcoes">
+                    <button type="button" data-fonte-acao="menos" class="btn btn-outline-light" aria-label="<%= t('Diminuir fonte') %>">A−</button>
+                    <button type="button" data-fonte-acao="padrao" class="btn btn-outline-light" aria-label="<%= t('Fonte padrão') %>">A</button>
+                    <button type="button" data-fonte-acao="mais" class="btn btn-outline-light" aria-label="<%= t('Aumentar fonte') %>">A+</button>
+                    <output id="fonte-percentual" aria-live="polite">100%</output>
+                </div>
+            </fieldset>
+        </section>
+        <section class="configuracoes-secao" aria-labelledby="titulo-aparencia">
+            <h3 id="titulo-aparencia" class="h6"><i class="bi bi-palette" aria-hidden="true"></i> <%= t('Aparência') %></h3>
+            <div class="configuracoes-opcoes" role="group" aria-labelledby="titulo-aparencia">
+                <button type="button" class="btn btn-outline-light" data-escolher-tema="claro" aria-pressed="false"><i class="bi bi-sun" aria-hidden="true"></i> <%= t('Tema claro') %></button>
+                <button type="button" class="btn btn-outline-light" data-escolher-tema="escuro" aria-pressed="true" title="<%= t('Restaurar tema padrão') %>"><i class="bi bi-moon-stars" aria-hidden="true"></i> <%= t('Tema escuro') %></button>
+            </div>
+        </section>
+        <section class="configuracoes-secao" aria-labelledby="titulo-idioma">
+            <h3 id="titulo-idioma" class="h6"><i class="bi bi-translate" aria-hidden="true"></i> <%= t('Idioma') %></h3>
+            <div class="configuracoes-opcoes" role="group" aria-labelledby="titulo-idioma" aria-describedby="ajuda-idioma">
+                <% for (const [codigo, nome] of [['pt-BR', 'Português (Brasil)'], ['en', 'English'], ['es', 'Español']]) { %>
+                    <button type="button" class="btn btn-outline-light" data-escolher-idioma="<%= codigo %>" lang="<%= codigo %>" aria-pressed="<%= idioma === codigo %>"><%= nome %></button>
+                <% } %>
+            </div>
+            <p id="ajuda-idioma" class="small text-secondary mt-2 mb-0"><%= t('Alterar o idioma recarrega a página. Salve alterações de formulários antes de continuar.') %></p>
+        </section>
+        <button id="concluir-configuracoes" type="button" class="btn btn-ifcine w-100"><%= t('Concluir') %></button>
+    </dialog>
+</div>

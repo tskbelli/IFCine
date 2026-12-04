@@ -1,0 +1,39 @@
+<%- include('../catalogo/cabecalho.ejs', { tituloPagina: 'Cadastro' }) %>
+
+<section class="auth-section">
+    <div class="container py-5">
+        <div class="auth-card mx-auto">
+            <div class="auth-icon"><i class="bi bi-person-plus"></i></div>
+            <span class="eyebrow"><%= t("Faça parte") %></span>
+            <h1 class="h2 mt-2"><%= t("Crie sua conta") %></h1>
+            <p class="text-secondary"><%= t("Use seus dados para avaliar os filmes do catálogo.") %></p>
+
+            <p class="text-secondary"><%= t("Você receberá um código de seis dígitos para confirmar seu e-mail.") %></p>
+            <form action="/cadastro" method="post">
+                <%- include('../partials/csrf-auth.ejs') %>
+                <div class="mb-3">
+                    <label for="nome" class="form-label"><%= t("Nome") %></label>
+                    <input id="nome" type="text" name="nome" value="<%= dados.nome || '' %>" class="form-control" minlength="2" maxlength="80" autocomplete="name" required>
+                </div>
+                <div class="mb-3">
+                    <label for="email" class="form-label"><%= t("E-mail") %></label>
+                    <input id="email" type="email" name="email" value="<%= dados.email || '' %>" class="form-control" autocomplete="email" required>
+                </div>
+                <div class="row g-3 mb-4">
+                    <div class="col-md-6">
+                        <label for="senha" class="form-label"><%= t("Senha") %></label>
+                        <%- include('../partials/campo-senha.ejs', { id: 'senha', autocomplete: 'new-password' }) %>
+                    </div>
+                    <div class="col-md-6">
+                        <label for="confirmarSenha" class="form-label"><%= t("Repita a senha") %></label>
+                        <%- include('../partials/campo-senha.ejs', { id: 'confirmarSenha', autocomplete: 'new-password' }) %>
+                    </div>
+                </div>
+                <button class="btn btn-ifcine w-100" type="submit" data-carregando="<%= t('Aguarde...') %>"><%= t("Cadastrar") %></button>
+            </form>
+            <p class="text-center text-secondary mt-4 mb-0"><%= t("Já tem conta?") %> <a class="link-verde" href="/login"><%= t("Entre aqui") %></a></p>
+        </div>
+    </div>
+</section>
+
+<%- include('../catalogo/rodape.ejs') %>

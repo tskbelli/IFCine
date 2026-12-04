@@ -1,0 +1,23 @@
+<%- include('../cabecalho.ejs', { tituloPagina: 'Avaliações' }) %>
+
+<div class="mb-4"><span class="eyebrow"><%= t("Moderação") %></span><h1 class="h2 mb-0"><%= t("Avaliações") %></h1><p class="text-secondary"><%= t("Visualize os comentários e oculte conteúdos quando necessário.") %></p></div>
+
+<% if (!avaliacoes.length) { %><div class="estado-vazio"><i class="bi bi-chat-square-text"></i><h3><%= t("Nenhuma avaliação registrada") %></h3></div><% } %>
+<div class="d-grid gap-3">
+    <% for (const avaliacao of avaliacoes) { %>
+        <article class="moderacao-card">
+            <div class="flex-grow-1">
+                <div class="d-flex flex-wrap align-items-center gap-2 mb-2"><strong><%= avaliacao.usuario.nome %></strong><span class="text-secondary"><%= t("avaliou") %></span><a href="/filmes/<%= avaliacao.filme.id %>"><%= avaliacao.filme.titulo %></a><span class="badge <%= avaliacao.ativo ? 'text-bg-success' : 'text-bg-secondary' %>"><%= avaliacao.ativo ? t('Publicada') : t('Oculta') %></span></div>
+                <div class="mb-2"><%- include('../../partials/estrelas.ejs', { valor: avaliacao.nota }) %></div>
+                <% if (avaliacao.comentario) { %><p class="mb-1"><%= avaliacao.comentario %></p><% } %>
+                <small class="text-secondary"><%= avaliacao.usuario.email %> · <%= new Date(avaliacao.updatedAt).toLocaleString(idioma) %></small>
+            </div>
+            <div class="d-flex flex-wrap gap-2">
+                <form action="/adm/avaliacao/ativo/<%= avaliacao.id %>" method="post"><button class="btn btn-outline-warning btn-sm" type="submit"><i class="bi <%= avaliacao.ativo ? 'bi-eye-slash' : 'bi-eye' %>"></i> <%= avaliacao.ativo ? t('Ocultar') : t('Publicar') %></button></form>
+                <form action="/adm/avaliacao/del/<%= avaliacao.id %>" method="post" data-confirmar="<%= t("Excluir esta avaliação?") %>" onsubmit="return confirm(this.dataset.confirmar);"><button class="btn btn-outline-danger btn-sm" type="submit"><i class="bi bi-trash"></i> <%= t("Excluir") %></button></form>
+            </div>
+        </article>
+    <% } %>
+</div>
+
+<%- include('../rodape.ejs') %>

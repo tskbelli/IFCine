@@ -1,0 +1,92 @@
+<%- include('cabecalho.ejs', { tituloPagina: 'Catálogo' }) %>
+
+<section class="catalogo-topo">
+    <div class="container py-5">
+        <div class="row align-items-center g-4">
+            <div class="col-lg-6 catalogo-identidade">
+                <span class="eyebrow"></span>
+                <h1 class="visually-hidden">IFCine</h1>
+                <img class="logo-tema-escuro logo-principal mt-2" src="/img/logo-principal-escuro.png" alt="IFCine">
+                <img class="logo-tema-claro logo-principal mt-2" src="/img/logo-principal-claro.png" alt="IFCine">
+                <p class="lead text-secondary mb-0"><%= t("acervo de curtas metragens academicos") %></p>
+            </div>
+            <div class="col-lg-6">
+                <form action="/" method="get" class="busca-catalogo">
+                    <div class="row g-2">
+                        <div class="col-12">
+                            <label class="visually-hidden" for="busca"><%= t("Título do filme") %></label>
+                            <div class="input-group">
+                                <span class="input-group-text"><i class="bi bi-search"></i></span>
+                                <input id="busca" type="search" name="busca" value="<%= busca %>" class="form-control" placeholder="<%= t("Pesquisar pelo título") %>">
+                            </div>
+                        </div>
+                        <div class="col-sm-5">
+                            <label class="visually-hidden" for="genero"><%= t("Gênero") %></label>
+                            <select id="genero" name="genero" class="form-select">
+                                <option value=""><%= t("Todos os gêneros") %></option>
+                                <% for (const item of generos) { %>
+                                    <option value="<%= item %>" <%= genero === item ? 'selected' : '' %>><%= t(item) %></option>
+                                <% } %>
+                            </select>
+                        </div>
+                        <div class="col-sm-4">
+                            <label class="visually-hidden" for="ano"><%= t("Ano do filme") %></label>
+                            <select id="ano" name="ano" class="form-select">
+                                <option value=""><%= t("Todos os anos") %></option>
+                                <% for (const item of anos) { %>
+                                    <option value="<%= item %>" <%= ano === String(item) ? 'selected' : '' %>><%= item %></option>
+                                <% } %>
+                            </select>
+                        </div>
+                        <div class="col-sm-3 d-grid"><button class="btn btn-ifcine" type="submit"><%= t("Buscar") %></button></div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="container py-5">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2 class="titulo-cartaz mb-0"><%= t("Filmes em cartaz") %></h2>
+        <% if (busca || genero || ano) { %><a class="link-verde" href="/"><%= t("Limpar filtros") %></a><% } %>
+    </div>
+
+    <% if (!filmes.length) { %>
+        <div class="estado-vazio">
+            <i class="bi bi-camera-reels"></i>
+            <h3><%= t("Nenhum filme encontrado") %></h3>
+            <p><%= t("Tente outro título, gênero ou ano.") %></p>
+        </div>
+    <% } %>
+
+    <div class="row g-4">
+        <% for (const filme of filmes) { const resumo = avaliacoes[filme.id]; %>
+            <div class="col-12 col-sm-6 col-lg-3">
+                <article class="filme-card h-100">
+                    <a href="/filmes/<%= filme.id %>" class="filme-capa">
+                        <% if (filme.capaSrc) { %>
+                            <img src="<%= filme.capaSrc %>" alt="<%= t("Capa de {titulo}", { titulo: filme.titulo }) %>">
+                        <% } else { %>
+                            <span class="capa-vazia"><i class="bi bi-camera-reels"></i><small>IFCine</small></span>
+                        <% } %>
+                        <span class="play-sobreposto"><i class="bi bi-play-fill"></i></span>
+                    </a>
+                    <div class="filme-conteudo">
+                        <span class="badge-genero"><%= t(filme.genero) %></span>
+                        <h3 class="h5 mt-2 mb-1"><a href="/filmes/<%= filme.id %>"><%= filme.titulo %></a></h3>
+                        <p class="meta-filme"><%= filme.ano %> · <%= formatarDuracao(filme) %><%= filme.edicao ? ' · ' + filme.edicao : '' %></p>
+                        <div class="avaliacao-resumo">
+                            <%- include('../partials/estrelas.ejs', { valor: resumo ? resumo.media : 0 }) %>
+                            <small><%= resumo ? resumo.quantidade : 0 %> <%= resumo && resumo.quantidade === 1 ? t('avaliação') : t('avaliações') %></small>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        <% } %>
+    </div>
+</section>
+
+<% if(usuarioLogado?.tipo === 'usuario' && typeof feed !== 'undefined' && feed){ %><%- include('feed.ejs',{feed}) %><% } %>
+
+<%- include('rodape.ejs') %>

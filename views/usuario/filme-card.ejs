@@ -1,0 +1,7 @@
+<article class="perfil-filme">
+    <a href="/filmes/<%= filme.id %>" class="perfil-filme-link">
+        <div class="perfil-filme-capa"><% if (filme.capaSrc) { %><img loading="lazy" src="<%= filme.capaSrc %>" alt=""><% } else { %><i class="bi bi-camera-reels" aria-hidden="true"></i><% } %></div>
+        <strong><%= filme.titulo %></strong><small class="text-secondary"><%= filme.ano %> · <%= t(filme.genero) %></small>
+    </a>
+    <% if (remover) { %><form action="/perfil/lista/<%= filme.id %>" method="post"><input type="hidden" name="csrfPerfil" value="<%= csrfPerfil %>"><input type="hidden" name="acao" value="remover"><input type="hidden" name="origem" value="perfil"><button class="btn btn-outline-light btn-sm w-100" type="submit"><i class="bi bi-x" aria-hidden="true"></i> <%= t('Remover') %></button></form><% } %>
+</article>

@@ -1,0 +1,10 @@
+<section class="container py-4 feed-amigos">
+    <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-4"><div><span class="eyebrow"><%= t('Comunidade') %></span><h2 class="h3 mb-0"><%= t('Atividades dos amigos') %></h2></div><a class="btn btn-outline-light btn-sm" href="/comunidade"><i class="bi bi-people" aria-hidden="true"></i> <%= t('Encontrar amigos') %></a></div>
+    <% if(!feed.atividades.length){ %><div class="estado-vazio compacto"><i class="bi bi-people" aria-hidden="true"></i><p><%= t(feed.temAmigos?'Nenhuma atividade recente dos seus amigos.':'Encontre outros cinéfilos e envie solicitações de amizade para começar.') %></p></div><% } %>
+    <div class="feed-lista"><% for(const item of feed.atividades){ %><article class="feed-card">
+        <div class="feed-capa"><a href="/filmes/<%= item.filme.id %>"><% if(item.filme.capaSrc){ %><img loading="lazy" src="<%= item.filme.capaSrc %>" alt="<%= item.filme.titulo %>"><% }else{ %><span class="capa-vazia"><i class="bi bi-camera-reels"></i></span><% } %></a></div>
+        <div class="min-w-0"><div class="d-flex flex-wrap justify-content-between align-items-center gap-2"><%- include('../partials/pessoa-social.ejs',{pessoa:item.pessoa,perfilVisivel:true}) %><small class="text-secondary"><%= new Date(item.data).toLocaleDateString(idioma) %></small></div>
+        <p class="small text-secondary mt-2 mb-1"><%= t(item.review?'Avaliou o filme':'Marcou como assistido') %></p><h3 class="h5"><a href="/filmes/<%= item.filme.id %><%= item.review?'#review-'+item.review._id:'' %>"><%= item.filme.titulo %></a></h3>
+        <% if(item.review){ %><%- include('../partials/estrelas.ejs',{valor:item.review.nota}) %><% if(item.review.comentario){ %><p class="mt-2 mb-0"><%= item.review.comentario %></p><% } %><%- include('../partials/curtida.ejs',{review:item.review,origem:'feed'}) %><% } %></div>
+    </article><% } %></div>
+</section>

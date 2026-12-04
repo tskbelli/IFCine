@@ -1,0 +1,20 @@
+<%- include('../catalogo/cabecalho.ejs', { tituloPagina: 'Reenviar código de confirmação' }) %>
+<section class="auth-section">
+    <div class="container py-5">
+        <div class="auth-card mx-auto">
+            <div class="auth-icon"><i class="bi bi-envelope-arrow-up" aria-hidden="true"></i></div>
+            <h1 class="h2 mt-2"><%= t('Reenviar código de confirmação') %></h1>
+            <p class="text-secondary"><%= t('Informe seu e-mail e sua senha de cadastro para solicitar um código.') %></p>
+            <form action="/reenviar-email" method="post" class="auth-form">
+                <%- include('../partials/csrf-auth.ejs') %>
+                <div class="mb-3"><label for="email" class="form-label"><%= t('E-mail') %></label>
+                    <input id="email" name="email" type="email" autocomplete="email" maxlength="254" class="form-control" value="<%= dados.email || '' %>" required></div>
+                <div class="mb-3"><label for="senha" class="form-label"><%= t('Senha') %></label>
+                    <%- include('../partials/campo-senha.ejs', { id: 'senha', autocomplete: 'current-password' }) %></div>
+                <button type="submit" class="btn btn-ifcine w-100" data-carregando="<%= t('Aguarde...') %>"><%= t('Reenviar código') %></button>
+            </form>
+            <p class="text-center mt-3 mb-0"><a class="link-verde" href="/login"><%= t('Voltar ao login') %></a></p>
+        </div>
+    </div>
+</section>
+<%- include('../catalogo/rodape.ejs') %>

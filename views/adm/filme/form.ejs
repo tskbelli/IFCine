@@ -1,0 +1,74 @@
+<% const duracao = separarDuracao(filme); %>
+<form action="<%= acao %>" method="post" enctype="multipart/form-data" class="painel-form" id="form-filme">
+    <div class="row g-3">
+        <div class="col-md-8">
+            <label for="titulo" class="form-label"><%= t("Título *") %></label>
+            <input id="titulo" type="text" name="titulo" value="<%= filme.titulo || '' %>" class="form-control" maxlength="150" required>
+        </div>
+        <div class="col-md-4">
+            <label for="genero" class="form-label"><%= t("Gênero *") %></label>
+            <select id="genero" name="genero" class="form-select" required>
+                <option value="" disabled <%= !filme.genero ? 'selected' : '' %>><%= t("Selecione um gênero") %></option>
+                <% for (const genero of generosPermitidos) { %>
+                    <option value="<%= genero %>" <%= filme.genero === genero ? 'selected' : '' %>><%= t(genero) %></option>
+                <% } %>
+            </select>
+        </div>
+        <div class="col-12">
+            <label for="sinopse" class="form-label"><%= t("Sinopse *") %></label>
+            <textarea id="sinopse" name="sinopse" class="form-control" rows="5" minlength="10" maxlength="2000" required><%= filme.sinopse || '' %></textarea>
+        </div>
+        <div class="col-sm-4">
+            <label for="ano" class="form-label"><%= t("Ano *") %></label>
+            <input id="ano" type="number" name="ano" value="<%= filme.ano ?? new Date().getFullYear() %>" class="form-control" min="1895" max="<%= new Date().getFullYear() %>" step="1" required>
+        </div>
+        <div class="col-sm-4">
+            <fieldset aria-describedby="ajuda-duracao">
+                <legend class="form-label fs-6"><%= t("Duração *") %></legend>
+                <div class="row g-2">
+                    <div class="col-6">
+                        <label for="minutos" class="form-label small"><%= t("Minutos") %></label>
+                        <input id="minutos" type="number" name="minutos" value="<%= duracao.minutos %>" class="form-control" min="0" max="5" step="1" required>
+                    </div>
+                    <div class="col-6">
+                        <label for="segundos" class="form-label small"><%= t("Segundos") %></label>
+                        <input id="segundos" type="number" name="segundos" value="<%= duracao.segundos %>" class="form-control" min="0" max="59" step="1" required>
+                    </div>
+                </div>
+                <div id="ajuda-duracao" class="form-text"><%= t("De 0min01s a 5min00s.") %></div>
+            </fieldset>
+        </div>
+        <div class="col-sm-4">
+            <label for="edicao" class="form-label"><%= t("Edição/ano da gincana") %></label>
+            <input id="edicao" type="text" name="edicao" value="<%= filme.edicao || '' %>" class="form-control" maxlength="60" placeholder="<%= t("Ex.: Gincana 2026") %>">
+        </div>
+        <div class="col-md-6">
+            <label for="diretor" class="form-label"><%= t("Direção") %></label>
+            <input id="diretor" type="text" name="diretor" value="<%= filme.diretor || '' %>" class="form-control" maxlength="120">
+        </div>
+        <div class="col-md-6">
+            <label for="link" class="form-label"><%= t("Link externo para assistir *") %></label>
+            <input id="link" type="url" name="link" value="<%= filme.link || '' %>" class="form-control" placeholder="https://drive.google.com/..." required>
+        </div>
+        <div class="col-12">
+            <label for="capa" class="form-label"><%= t("Arquivo da capa") %></label>
+            <input id="capa" type="file" name="capa" class="form-control" accept=".jpg,.jpeg,.png,.webp,image/jpeg,image/png,image/webp" aria-describedby="ajuda-capa">
+            <div id="ajuda-capa" class="form-text"><%= t("JPG, JPEG, PNG ou WebP, até 5 MB. Ao editar, deixe vazio para manter a capa atual. Se houver erro no formulário, selecione o arquivo novamente.") %></div>
+        </div>
+        <div class="col-12" id="capa-preview-container" <%= !filme.capaSrc ? 'hidden' : '' %>>
+            <span class="form-label d-block" id="capa-preview-label"><%= t("Capa atual") %></span>
+            <img id="capa-preview" class="capa-admin-preview" <% if (filme.capaSrc) { %>src="<%= filme.capaSrc %>"<% } %> data-capa-atual="<%= filme.capaSrc || '' %>" alt="<%= t("Prévia da capa") %>">
+        </div>
+        <div class="col-12">
+            <div class="form-check form-switch">
+                <input id="ativo" type="checkbox" name="ativo" class="form-check-input" <%= filme.ativo !== false ? 'checked' : '' %>>
+                <label for="ativo" class="form-check-label"><%= t("Exibir este filme no catálogo") %></label>
+            </div>
+        </div>
+    </div>
+    <div class="d-flex flex-wrap gap-2 mt-4">
+        <button class="btn btn-ifcine" type="submit"><i class="bi bi-check-lg"></i> <%= t("Salvar filme") %></button>
+        <a class="btn btn-outline-light" href="/adm/filme/lst"><%= t("Cancelar") %></a>
+    </div>
+</form>
+<script src="/js/filme-form.js" defer></script>

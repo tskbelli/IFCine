@@ -1,0 +1,105 @@
+<%- include('cabecalho.ejs', { tituloPagina: filme.titulo, tituloOriginal: true }) %>
+
+<section class="detalhe-hero">
+    <div class="container py-5">
+        <div class="row g-5 align-items-center">
+            <div class="col-md-4 col-lg-3">
+                <div class="detalhe-capa">
+                    <% if (filme.capaSrc) { %>
+                        <img src="<%= filme.capaSrc %>" alt="<%= t("Capa de {titulo}", { titulo: filme.titulo }) %>">
+                    <% } else { %>
+                        <span class="capa-vazia"><i class="bi bi-camera-reels"></i><small>IFCine</small></span>
+                    <% } %>
+                </div>
+            </div>
+            <div class="col-md-8 col-lg-9">
+                <span class="badge-genero"><%= t(filme.genero) %></span>
+                <h1 class="display-4 fw-bold mt-3"><%= filme.titulo %></h1>
+                <p class="meta-filme fs-6"><%= filme.ano %> · <%= formatarDuracao(filme) %><%= filme.diretor ? ' · ' + t('Direção:') + ' ' + filme.diretor : '' %><%= filme.edicao ? ' · ' + filme.edicao : '' %></p>
+                <p class="sinopse"><%= filme.sinopse %></p>
+                <div class="d-flex flex-wrap align-items-center gap-3 mt-4">
+                    <a class="btn btn-ifcine btn-lg" href="<%= filme.link %>" target="_blank" rel="noopener noreferrer"><i class="bi bi-play-fill"></i> <%= t("Assistir") %></a>
+                    <% if (usuarioLogado && usuarioLogado.tipo !== 'admin' && typeof csrfPerfil !== 'undefined' && csrfPerfil) { const salvo = typeof naLista !== 'undefined' && naLista; %>
+                    <form action="/perfil/lista/<%= filme.id %>" method="post">
+                        <input type="hidden" name="csrfPerfil" value="<%= csrfPerfil %>"><input type="hidden" name="acao" value="<%= salvo ? 'remover' : 'adicionar' %>">
+                        <button type="submit" class="btn btn-outline-light" aria-pressed="<%= salvo %>"><i class="bi <%= salvo ? 'bi-bookmark-check-fill' : 'bi-bookmark-plus' %>" aria-hidden="true"></i> <%= t(salvo ? 'Remover da lista' : 'Quero assistir') %></button>
+                    </form>
+                    <% const marcado=typeof assistido !== 'undefined' && assistido; %><form action="/perfil/assistido/<%= filme.id %>" method="post"><input type="hidden" name="csrfPerfil" value="<%= csrfPerfil %>"><button class="btn btn-outline-light" name="acao" value="<%= marcado?'remover':'marcar' %>" aria-pressed="<%= Boolean(marcado) %>"><i class="bi <%= marcado?'bi-check-circle-fill':'bi-check-circle' %>" aria-hidden="true"></i> <%= t(marcado?'Assistido — desmarcar':'Marcar como assistido') %></button></form>
+                    <% } %>
+                    <div class="nota-grande"><%- include('../partials/estrelas.ejs', { valor: media }) %><small><%= quantidade %> <%= quantidade === 1 ? t('avaliação') : t('avaliações') %></small></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="container py-5">
+    <div class="row g-5">
+        <div class="col-lg-5">
+            <div class="painel-form sticky-lg-top">
+                <h2 class="h4"><%= avaliacaoUsuario ? t('Atualize sua avaliação') : t('Avalie este filme') %></h2>
+                <% if (usuarioLogado?.tipo === 'usuario') {
+                    const rascunho = typeof rascunhoAvaliacao !== 'undefined' ? rascunhoAvaliacao : null;
+                    const dadosFormulario = rascunho || avaliacaoUsuario;
+                %>
+                    <% if (avaliacaoUsuario) { %>
+                        <p class="text-secondary"><%= t("Você já avaliou este filme com") %> <strong><%= formatarNota(avaliacaoUsuario.nota) %> <%= t("estrelas") %></strong><%= t(". Ao salvar, sua avaliação será atualizada.") %></p>
+                    <% } %>
+                    <form action="/filmes/<%= filme.id %>/avaliar" method="post">
+                        <fieldset class="mb-3" aria-describedby="ajuda-estrelas">
+                            <legend class="form-label"><%= t("Sua nota") %></legend>
+                            <div class="star-rating">
+                                <% for (let metade = 10; metade >= 1; metade--) { const nota = metade / 2; %>
+                                    <input type="radio" id="estrela<%= metade %>" name="nota" value="<%= nota %>" aria-label="<%= formatarNota(nota) %> <%= t(nota === 1 ? 'estrela' : 'estrelas') %>" <%= dadosFormulario && dadosFormulario.nota === nota ? 'checked' : '' %> required>
+                                    <label class="<%= metade % 2 ? 'metade-esquerda' : 'metade-direita' %>" for="estrela<%= metade %>" title="<%= formatarNota(nota) %> <%= t(nota === 1 ? 'estrela' : 'estrelas') %>">
+                                        <span class="icone-vazio" aria-hidden="true">☆</span><span class="icone-cheio" aria-hidden="true">★</span>
+                                    </label>
+                                <% } %>
+                            </div>
+                            <output id="nota-selecionada" class="d-block small estrelas mt-2" aria-live="polite"><%= dadosFormulario ? t('Sua nota:') + ' ' + formatarNota(dadosFormulario.nota) + ' / 5' : t('Escolha sua nota') %></output>
+                            <div id="ajuda-estrelas" class="form-text"><%= t("Toque na metade esquerda para meia estrela e na direita para uma inteira. Pelo teclado, use as setas.") %></div>
+                        </fieldset>
+                        <div class="mb-3">
+                            <label for="comentario" class="form-label"><%= t("Comentário (opcional)") %></label>
+                            <textarea id="comentario" name="comentario" class="form-control" rows="5" maxlength="800" placeholder="<%= t("Conte o que achou") %>" aria-describedby="ajuda-comentario"<% if (rascunho) { %> aria-invalid="true"<% } %>>
+<%= dadosFormulario ? dadosFormulario.comentario : '' %></textarea>
+                            <div id="ajuda-comentario" class="form-text"><%= t("Máximo de 800 caracteres. Críticas são bem-vindas, mas evite palavrões, ofensas e discursos de ódio.") %></div>
+                        </div>
+                        <button class="btn btn-ifcine w-100" type="submit"><%= avaliacaoUsuario ? t('Atualizar avaliação') : t('Salvar avaliação') %></button>
+                    </form>
+                <% } else if (usuarioLogado?.tipo === 'admin') { %>
+                    <p class="text-secondary"><%= t('As avaliações são destinadas aos usuários comuns.') %></p>
+                    <a class="btn btn-outline-light" href="/adm"><%= t('Administração') %></a>
+                <% } else { %>
+                    <p class="text-secondary"><%= t("Entre na sua conta para dar uma nota e escrever um comentário.") %></p>
+                    <a class="btn btn-ifcine w-100" href="/login"><%= t("Entrar para avaliar") %></a>
+                <% } %>
+            </div>
+        </div>
+        <div class="col-lg-7">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+                <h2 class="h4 mb-0"><%= t("Avaliações da comunidade") %></h2>
+                <span class="badge-genero"><%= avaliacoes.length %> <%= t(avaliacoes.length === 1 ? "publicada" : "publicadas") %></span>
+            </div>
+            <nav id="reviews" class="d-flex gap-2 flex-wrap mb-3" aria-label="<%= t('Ordenar reviews') %>"><a class="btn btn-sm <%= typeof ordem==='undefined'||ordem!=='curtidas'?'btn-ifcine':'btn-outline-light' %>" href="?ordem=recentes#reviews"><%= t('Mais recentes') %></a><a class="btn btn-sm <%= typeof ordem!=='undefined'&&ordem==='curtidas'?'btn-ifcine':'btn-outline-light' %>" href="?ordem=curtidas#reviews"><%= t('Mais curtidas') %></a></nav>
+            <% if (!avaliacoes.length) { %>
+                <div class="estado-vazio compacto"><i class="bi bi-chat-square-text"></i><p><%= t("Seja a primeira pessoa a avaliar.") %></p></div>
+            <% } %>
+            <div class="d-grid gap-3" data-lista-reviews="<%= typeof ordem !== 'undefined' ? ordem : 'recentes' %>">
+                <% for (const avaliacao of avaliacoes) { %>
+                    <article class="review-card" id="review-<%= avaliacao._id || avaliacao.id %>" data-review-total="<%= avaliacao.totalCurtidas || 0 %>" data-review-data="<%= new Date(avaliacao.createdAt || avaliacao.updatedAt).getTime() %>">
+                        <div class="d-flex justify-content-between gap-3">
+                            <div><strong><% if (avaliacao.usuario.ativo && avaliacao.usuario.tipo !== 'admin' && avaliacao.usuario.emailVerificado !== false && (avaliacao.usuario.apelido || avaliacao.usuario._id || avaliacao.usuario.id)) { %><a class="perfil-link" href="<%= avaliacao.usuario.apelido ? '/u/' + avaliacao.usuario.apelido : '/perfil/usuario/' + (avaliacao.usuario._id || avaliacao.usuario.id) %>"><% if (avaliacao.usuario.fotoPerfilTipo) { %><img class="perfil-miniatura me-2" src="/perfil/imagem/<%= avaliacao.usuario._id || avaliacao.usuario.id %>/avatar" alt=""><% } %><%= avaliacao.usuario.nome %></a><% } else { %><%= avaliacao.usuario.nome %><% } %></strong><div><%- include('../partials/estrelas.ejs', { valor: avaliacao.nota }) %></div></div>
+                            <small class="text-secondary"><%= new Date(avaliacao.updatedAt).toLocaleDateString(idioma) %></small>
+                        </div>
+                        <% if (avaliacao.comentario) { %><p class="mb-0 mt-3"><%= avaliacao.comentario %></p><% } %>
+                        <%- include('../partials/curtida.ejs',{review:avaliacao,origem:'filme'}) %>
+                    </article>
+                <% } %>
+            </div>
+        </div>
+    </div>
+</section>
+
+<script src="/js/avaliacao-form.js" defer></script>
+<%- include('rodape.ejs') %>
